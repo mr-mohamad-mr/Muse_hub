@@ -32,7 +32,7 @@
         (url.origin === 'https://github.com' &&
           url.pathname.startsWith('/mr-mohamad-mr/Muse_hub/blob/main/docs/')) ||
         (url.origin === 'https://mr-mohamad-mr.github.io' &&
-          url.pathname === '/muse-hub/downloads.html');
+          url.pathname === '/Muse_hub/downloads.html');
     } catch { return false; }
   };
   const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);

@@ -66,7 +66,7 @@ class MuseHubSocialPreview(unittest.TestCase):
         self.assertEqual(struct.unpack(">II", data[16:24]), (1200, 630))
         self.assertLess(len(data), 1000000)
         self.assertGreater(len(data), 15000)
-        self.assertEqual(urlparse(IMAGE).path, "/muse-hub/social-card.png")
+        self.assertEqual(urlparse(IMAGE).path, "/Muse_hub/social-card.png")
 
     def test_homepage_structured_data_advertises_image(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")

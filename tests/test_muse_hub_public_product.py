@@ -106,7 +106,7 @@ class MuseHubPublicProduct(unittest.TestCase):
                 self.assertIsNone(parsed.username)
                 self.assertIsNone(parsed.password)
                 if parsed.hostname=="mr-mohamad-mr.github.io":
-                    self.assertTrue(parsed.path.startswith("/muse-hub/"))
+                    self.assertTrue(parsed.path.startswith("/Muse_hub/"))
 
     def test_repository_metadata_describes_the_product_and_search_topics(self):
         metadata=json.loads(read('.github/muse-hub-metadata-proposal.json'))

@@ -2,11 +2,15 @@
 
 <img src="hub/site/muse-mark.png" width="88" height="88" alt="Muse Hub logo">
 
-Muse Hub is an open-source toolkit for Meta's Muse AI. Set up a specialist, search the library, or build on a full-stack Space.
+A toolkit for Meta's Muse AI, maintained by [Mamad Mirza](https://github.com/mr-mohamad-mr). Set up a specialist, search the library over MCP, or build on a Space.
 
 Choose from **15 independent assistants**, each with Main and **three subchats**. Add **5,200+ skills**, **nearly 400 workflows**, **50+ tool guides**, **550+ task starters**, and **273 connectors**.
 
 **[Browse Space templates](docs/spaces/README.md)** · **[Choose an assistant](docs/DOWNLOAD_A_SPECIALIST.md)** · **[Download v1.6.2](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2)** · **[Visit Muse Hub](https://mr-mohamad-mr.github.io/Muse_hub/)** · [Get started](docs/GETTING_STARTED.md)
+
+## What this edition adds
+
+[Core rules](docs/edition/CORE_RULES.md) (anti-slop tests) · [MCP server](docs/edition/MCP_SERVER.md) with six typed tools · [Personal skills index](docs/edition/PERSONAL_SKILLS_INDEX.md) (about 9,000 skills, not copied) · [Catalog](docs/edition/CATALOG.md).
 
 ## Build from a Space template
 
@@ -70,16 +74,16 @@ Each kit includes role-specific skills, workflows, and examples. [Setup and save
 
 ## Put your assistant to work
 
-- **[Tools for each specialist](docs/collection/SPECIALIST_LIBRARY.md):** find included methods, workflows and recommended plugins for your work.
-- **[50+ tool guides](docs/tools/README.md):** follow setup instructions and practical recipes for research, automation, design, software and data tools.
+- **[Tools for each specialist](docs/collection/SPECIALIST_LIBRARY.md):** included methods, workflows and recommended plugins.
+- **[50+ tool guides](docs/tools/README.md):** setup and practical recipes for research, automation, design, software and data tools.
 - **[Skills and workflows](docs/SKILLS.md):** find methods for research, data analysis, design reviews and project handoffs.
-- **[Task starters](collections/muse-starters-v1/CATALOG.md):** start from one of 558 focused configurations, then bring your own brief and files.
-- **[Engineering](docs/WORKFLOWS.md#engineering-reproduce-repair-review):** reproduce a failure, make a focused repair, run regression checks, and review the result.
-- **[Family Link](docs/FAMILY_LINK.md):** link two Muse personal assistants through a connection you configure, so they can exchange requests and results while keeping their own notes and preferences.
-- **[Companion Home](docs/COMPANION_HOME.md):** save room notes, explore the Studio, and take an Arcade break.
-- **[Connectors](docs/connectors/README.md):** find setup instructions for 273 services, then choose the account and permissions for the service you need.
+- **[Task starters](collections/muse-starters-v1/CATALOG.md):** 558 focused configurations; bring your own brief and files.
+- **[Engineering](docs/WORKFLOWS.md#engineering-reproduce-repair-review):** reproduce a failure, repair it, run regression checks and review.
+- **[Family Link](docs/FAMILY_LINK.md):** link two Muse personal assistants through a connection you configure; each keeps its own notes and preferences.
+- **[Companion Home](docs/COMPANION_HOME.md):** room notes, the Studio and an Arcade break.
+- **[Connectors](docs/connectors/README.md):** setup instructions for 273 services, with the account and permissions each needs.
 
-Explore [specialists by task](docs/handbook/specialists-by-task.md) or browse the [included tools](docs/CAPABILITIES.md).
+See [specialists by task](docs/handbook/specialists-by-task.md) or the [included tools](docs/CAPABILITIES.md).
 
 ## Use Muse from your terminal
 
@@ -89,7 +93,7 @@ For the toolkit commands below, use Python 3.12+ and Git:
 
 ```sh
 git clone https://github.com/mr-mohamad-mr/Muse_hub.git
-cd muse-hub
+cd Muse_hub
 python -B quickstart.py --role personal-companion --to "$HOME/my-assistant-kit"
 python -B tools/muse_collection.py demo data-engineer
 ```
@@ -104,10 +108,12 @@ Search the catalog from your toolkit checkout:
 python -B tools/discover.py search "sql query"
 ```
 
-Filter by specialist, preview a selection with `plan`, then use `build` to create a ZIP with its skills, workflows and supporting files. [Find and build guide](docs/collection/FIND_AND_BUILD.md).
+Filter by specialist, preview with `plan`, then `build` a ZIP with its skills, workflows and files. [Find and build guide](docs/collection/FIND_AND_BUILD.md).
 
 ## Explore Muse Hub
 
-Explore [Muse features](https://muse.ai/), companion spaces, computer tools and automation on [the website](https://mr-mohamad-mr.github.io/Muse_hub/). Search the [Muse Hub guides and official Meta resources](https://mr-mohamad-mr.github.io/Muse_hub/public/index.html) for your next tool or project.
+The site and [downloads](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html) open locally from `hub/site`. Site, release and ZIP links go live once published here; until then, build kits locally.
 
-[All downloads](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html) · [Current release](https://github.com/mr-mohamad-mr/Muse_hub/releases/latest) · [Downloads and checksums](docs/RELEASES.md) · [Documentation](docs/README.md) · [AI-agent discovery index](llms.txt) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Current release](https://github.com/mr-mohamad-mr/Muse_hub/releases/latest) · [Checksums](docs/RELEASES.md) · [Docs](docs/README.md) · [AI-agent discovery index](llms.txt) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Credits](docs/edition/NOTICE.md)
+
+Built on the Atlas-Agents-Hub/muse-hub template v1.6.2 (MIT); its notice is kept in [LICENSE](LICENSE).

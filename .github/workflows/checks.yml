@@ -23,6 +23,10 @@ jobs:
           python-version: '3.12'
       - name: Product, privacy and distribution integrity
         run: python -B scripts/check_public.py
+      - name: Generated catalog and website inventory are current
+        run: |
+          python -B tools/catalog_index.py --check
+          python -B scripts/refresh_site_integrity.py --check
       - name: Browser journeys and resource navigation
         timeout-minutes: 5
         run: node tests/hub_experience_browser.cjs hub/site "$(command -v google-chrome)" "$RUNNER_TEMP/muse-hub-browser-${{ github.run_id }}-${{ github.run_attempt }}" --require-journeys

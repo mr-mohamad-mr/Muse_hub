@@ -17,7 +17,7 @@ class PublicDocsCanonicalPositioning(unittest.TestCase):
      for path in CURRENT:
          with self.subTest(path=path):
              text=(ROOT/path).read_text("utf8")
-             repository_links.extend(re.findall(r'https://github[.]com/[^/]+/muse-hub',text))
+             repository_links.extend(re.findall(r'https://github[.]com/[^/]+/(?:muse-hub|Muse_hub)',text))
      self.assertTrue(repository_links)
      self.assertEqual(set(repository_links),{"https://github.com/mr-mohamad-mr/Muse_hub"})
  def test_readme_has_clear_specialist_directory_and_setup_routes(self):

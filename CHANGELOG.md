@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased (Mamad Mirza edition)
+
+- Maintained at github.com/mr-mohamad-mr/Muse_hub: every repository, site and download link points here, with no dependency on the original template.
+- Serve the library to any MCP host with `tools/mcp_server.py`: six typed, read-only tools over stdio. See [MCP server](docs/edition/MCP_SERVER.md).
+- Search the separate personal skills index on demand with `tools/skills_index.py`, and report overlap instead of copying skills.
+- Read the [core rules](docs/edition/CORE_RULES.md) and browse the [catalog by category](docs/edition/CATALOG.md).
+- Fix a race in the browser journey test that read the subject page before the goal-link navigation finished.
+
 ## v1.6.2
 
 - Copy a setup or update prompt for any of the 15 specialists, with guidance for Main, subchats and existing personal settings.

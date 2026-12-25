@@ -2,7 +2,7 @@
 
 ## Origin
 
-This repository started from the [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) template, version 1.6.2, released under the MIT License by the Muse AI Agent Presets contributors. Their copyright notice is kept in [LICENSE](../../LICENSE). Changes since then are by Mamad Mirza and are released under the same license.
+This repository started from the [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) template, version 1.6.2, released under the MIT License by the Muse AI Agent Presets contributors. Their copyright notice is kept in [LICENSE](../../LICENSE). Changes since then are copyright (c) 2026 Mamad Mirza and are released under the same MIT License. LICENSE itself is left byte-for-byte unchanged because the specialist source kits pin its hash.
 
 The repository has no runtime or build dependency on the template: links, scripts and workflows point to this repository.
 

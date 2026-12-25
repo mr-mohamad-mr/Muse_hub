@@ -2,7 +2,7 @@
 
 <img src="hub/site/muse-mark.png" width="88" height="88" alt="Muse Hub logo">
 
-A toolkit for Meta's Muse AI, maintained by [Mamad Mirza](https://github.com/mr-mohamad-mr). Set up a specialist, search the library over MCP, or build on a Space.
+An open-source toolkit for Meta's Muse AI, maintained by [Mamad Mirza](https://github.com/mr-mohamad-mr). Set up a specialist, search the library over MCP, or build on a Space.
 
 Choose from **15 independent assistants**, each with Main and **three subchats**. Add **5,200+ skills**, **nearly 400 workflows**, **50+ tool guides**, **550+ task starters**, and **273 connectors**.
 

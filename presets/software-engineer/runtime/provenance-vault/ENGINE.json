@@ -1,0 +1,19 @@
+{
+  "external_effects_enabled": false,
+  "files": {
+    "provenance_vault.py": "c5f5d82269f5e00b47fbc22dcb677275f2558b38de9286f64af5bb490ee53930"
+  },
+  "local_evidence_only": true,
+  "native_muse_status": "UNBOUND",
+  "original_owner_state_included": false,
+  "redistribution_rights_verified": false,
+  "registered_native_tools": [],
+  "role_id": "software-engineer",
+  "schema": "software-engineer/provenance-vault-runtime-v1",
+  "skills": {
+    "SKILL.md": "46929ee848d0d4dabdb9d035d09af9f96c8d3e90a1d8284b2ddeec187977ee88",
+    "skill.yaml": "ce21435fe883656e179af8c8bfa76700d871e90302a190bc3715c1e35e4dea11"
+  },
+  "source_file": "src/muse_presets/provenance_vault.py",
+  "source_grade": "LOCAL_SOURCE_DERIVED_CANDIDATE"
+}

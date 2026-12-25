@@ -1,0 +1,188 @@
+{
+  "count": 9,
+  "items": [
+    {
+      "category": "Muse Hub",
+      "id": "MH-101",
+      "install_method": "Choose a starter task and open its setup guide.",
+      "license_class": "MUSE_HUB",
+      "name": "Muse Hub setup",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "companion",
+        "doors"
+      ],
+      "summary": "Set up a specialist, start with a Space, or choose a workflow.",
+      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/GETTING_STARTED.md"
+    },
+    {
+      "category": "Muse Hub",
+      "id": "MH-102",
+      "install_method": "Follow the terminal guide for your operating system.",
+      "license_class": "MUSE_HUB",
+      "name": "Muse Hub terminal guide",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "cli"
+      ],
+      "summary": "Use the local toolkit and keep project files together.",
+      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/TERMINAL.md"
+    },
+    {
+      "category": "Muse Hub",
+      "id": "MH-103",
+      "install_method": "Download Planner from the guide and create your Space.",
+      "license_class": "MUSE_HUB",
+      "name": "Muse Planner",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "companion"
+      ],
+      "summary": "Set up a Space for projects, next actions, and weekly reviews.",
+      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/spaces/MUSE_PLANNER.md"
+    },
+    {
+      "category": "Muse Hub",
+      "id": "MH-104",
+      "install_method": "Open the guide and try the handoff example.",
+      "license_class": "MUSE_HUB",
+      "name": "Family Link",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "family"
+      ],
+      "summary": "Hand off a task with the context, recipient, and result clearly defined.",
+      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/FAMILY_LINK.md"
+    },
+    {
+      "category": "Muse Hub",
+      "id": "MH-105",
+      "install_method": "Choose a workflow and open its guide.",
+      "license_class": "MUSE_HUB",
+      "name": "Engineering workflows",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "doors"
+      ],
+      "summary": "Search workflows for software repair, reviews, and release checks.",
+      "url": "https://atlas-agents-hub.github.io/muse-hub/downloads.html?type=workflow"
+    },
+    {
+      "category": "Official Meta",
+      "id": "MH-106",
+      "install_method": "Sign in to your Muse account.",
+      "license_class": "OFFICIAL_META",
+      "name": "Muse Personal AI Assistant",
+      "platform": "Muse Personal AI Assistant",
+      "route_tags": [
+        "desktop",
+        "watch",
+        "companion"
+      ],
+      "summary": "Open Meta’s personal AI assistant.",
+      "url": "https://muse.ai/"
+    },
+    {
+      "category": "Official Meta",
+      "id": "MH-001",
+      "install_method": "Read Meta’s SDK guide and choose an example for your device.",
+      "license_class": "OFFICIAL_META",
+      "name": "Muse Gadgets SDK",
+      "platform": "ESP32 and Linux",
+      "route_tags": [
+        "watch"
+      ],
+      "summary": "Build devices that connect to Muse with Meta’s open-source SDK.",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk"
+    },
+    {
+      "category": "Official Meta",
+      "id": "MH-003",
+      "install_method": "Follow Meta’s installation and sign-in instructions.",
+      "license_class": "OFFICIAL_META",
+      "name": "Muse Code",
+      "platform": "Muse Code",
+      "route_tags": [
+        "cli"
+      ],
+      "summary": "Read Meta’s setup guide for its terminal coding agent.",
+      "url": "https://dev.meta.ai/docs/muse-code"
+    },
+    {
+      "category": "Official Meta",
+      "id": "MH-004",
+      "install_method": "Open the official documentation.",
+      "license_class": "OFFICIAL_META",
+      "name": "Meta Model API computer use",
+      "platform": "Meta Model API",
+      "route_tags": [
+        "desktop"
+      ],
+      "summary": "Read Meta’s developer guide to computer use in the Model API.",
+      "url": "https://dev.meta.ai/docs/computer-use"
+    }
+  ],
+  "routes": [
+    {
+      "description": "Muse Hub CLI guide",
+      "id": "cli",
+      "notice": "Read the Muse Hub terminal guide or go to Meta’s Muse Code documentation.",
+      "source_ids": [
+        "MH-102",
+        "MH-003"
+      ],
+      "title": "Use the terminal"
+    },
+    {
+      "description": "Web app and API docs",
+      "id": "desktop",
+      "notice": "Open Muse on the web or read Meta’s computer-use documentation for API projects.",
+      "source_ids": [
+        "MH-106",
+        "MH-004"
+      ],
+      "title": "Use Muse on a computer"
+    },
+    {
+      "description": "Official Meta SDK",
+      "id": "watch",
+      "notice": "Open Muse or browse Meta’s SDK for building a connected device.",
+      "source_ids": [
+        "MH-106",
+        "MH-001"
+      ],
+      "title": "Connect a device"
+    },
+    {
+      "description": "Family Link setup",
+      "id": "family",
+      "notice": "Use Family Link to give another assistant a well-defined task and the right context.",
+      "source_ids": [
+        "MH-104"
+      ],
+      "title": "Hand off a task"
+    },
+    {
+      "description": "Repair and review",
+      "id": "doors",
+      "notice": "Pick a workflow for a specific engineering task and check its expected result.",
+      "source_ids": [
+        "MH-101",
+        "MH-105"
+      ],
+      "title": "Test a workflow"
+    },
+    {
+      "description": "Muse Planner setup",
+      "id": "companion",
+      "notice": "Set up Muse Hub, start a Planner Space, or open your Muse account.",
+      "source_ids": [
+        "MH-101",
+        "MH-103",
+        "MH-106"
+      ],
+      "title": "Start with an app"
+    }
+  ],
+  "schema": "muse-resource-directory/v2"
+}

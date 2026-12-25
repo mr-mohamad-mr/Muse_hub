@@ -1,0 +1,366 @@
+{
+  "schema": "specialist-ai-agent-kits/discovery/v1",
+  "project": "Muse Hub",
+  "repository": "https://github.com/Atlas-Agents-Hub/muse-hub",
+  "release": "v1.6.2",
+  "license": "MIT",
+  "python_minimum": "3.12",
+  "dependency_note": "Git requirements vary by executable kit; read its included start guide. The Creative Studio example needs Python 3.12+ without Git.",
+  "sha256_index": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS",
+  "complete_toolkit": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-specialist-toolkit-v1.6.2.zip",
+  "starter_roles": [
+    "coordinator",
+    "software-engineer",
+    "model-builder",
+    "research-evaluator",
+    "creative-studio",
+    "adversarial-verifier",
+    "personal-companion",
+    "garden-companion",
+    "learning-coach",
+    "claims-adjudicator",
+    "reverse-engineering-researcher",
+    "data-engineering-architect",
+    "infrastructure-reliability-engineer",
+    "automation-engineer",
+    "product-interface-designer"
+  ],
+  "verification": {
+    "archive_digest_mechanism": "SHA-256 checksum index supplied with release",
+    "example_verified_included_self_tests": "python -I -B run.py --operation self-test",
+    "example_role": "creative-studio"
+  },
+  "source_entrypoints": {
+    "readme": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/README.md",
+    "quickstart": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/GITHUB_QUICKSTART.md",
+    "capabilities": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/CAPABILITIES.md",
+    "agent_questions": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/discovery/AI_AGENT_GUIDE.md",
+    "security": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/SECURITY.md",
+    "documentation_index": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/README.md"
+  },
+  "released_starter_roles": [
+    "coordinator",
+    "software-engineer",
+    "model-builder",
+    "research-evaluator",
+    "creative-studio",
+    "adversarial-verifier",
+    "personal-companion",
+    "garden-companion",
+    "learning-coach",
+    "claims-adjudicator",
+    "reverse-engineering-researcher",
+    "data-engineering-architect",
+    "infrastructure-reliability-engineer",
+    "automation-engineer",
+    "product-interface-designer"
+  ],
+  "source_starter_role_count": 15,
+  "released_starter_zip_count": 15,
+  "unique_source_skill_procedures": 50,
+  "shared_source_skills": 5,
+  "generated_descriptors_per_role": 8,
+  "curated_task_collection": {
+    "skills": 5242,
+    "workflow_recipes": 396,
+    "starter_configurations": 558,
+    "standalone_extension_kits": 4,
+    "local_extension_operations": 11,
+    "guide": "docs/collection/MUSE_CURATED_COLLECTION.md",
+    "catalog": "collections/muse-starters-v1/SKILL_INDEX.md",
+    "setup": "docs/collection/SPECIALIST_QUICKSTART.md"
+  },
+  "daily_desk": {
+    "status": "LOCAL_NOTEBOOK",
+    "guide": "docs/spaces/DAILY_DESK.md",
+    "entrypoint": "examples/daily_desk.py",
+    "existing_backend": [
+      "PersonalCompanion",
+      "SpaceCompanion",
+      "space_server.make_server"
+    ],
+    "features": [
+      "task_and_note_editing",
+      "reopen",
+      "revision_conflicts",
+      "exact_operation_replay",
+      "canonical_archive",
+      "create_only_restore"
+    ],
+    "tagged_release_asset": true
+  },
+  "configuration_count": 573,
+  "configuration_breakdown": {
+    "task_starters": 558,
+    "specialist_profiles": 15
+  },
+  "skill_collection": {
+    "developed_task_skills": 5242,
+    "workflows": 396,
+    "original_overlapping_procedures": 50,
+    "catalog": "https://github.com/Atlas-Agents-Hub/muse-hub/tree/main/collections/muse-starters-v1"
+  },
+  "custom_connector_count": 273,
+  "custom_connector_catalog": {
+    "path": "docs/connectors/catalog.json",
+    "directory": "docs/connectors/index.html"
+  },
+  "local_workbenches": [
+    {
+      "name": "Daily Desk",
+      "specialist": "personal-companion",
+      "demo": "examples/daily_desk.py",
+      "guide": "docs/spaces/DAILY_DESK.md",
+      "storage": "SQLite"
+    },
+    {
+      "name": "Muse Task Board",
+      "specialist": "personal-companion",
+      "demo": "examples/task_board/run.py",
+      "guide": "docs/spaces/TASK_BOARD.md",
+      "storage": "SQLite",
+      "features": [
+        "task_cards",
+        "drag_and_keyboard_moves",
+        "saved_revisions",
+        "json_export_and_import",
+        "assistant_request_and_result"
+      ]
+    }
+  ],
+  "first_use": {
+    "muse": "docs/GETTING_STARTED.md",
+    "tools": "docs/TERMINAL.md#run-muse-hub-tools",
+    "personal_companion": "docs/COMPANION_HOME.md#open-companion-home",
+    "connectors": "docs/connectors/README.md"
+  },
+  "download_scope": "All current download links resolve to the v1.6.2 release. Each specialist ZIP includes its setup instructions and component files.",
+  "product_tagline": "Get more out of Muse.",
+  "release_page": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2",
+  "v1_sha256_index": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS",
+  "v1_assets": {
+    "source": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-specialist-toolkit-v1.6.2.zip",
+    "specialists": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-specialists-v1.6.2.zip",
+    "skills": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-skills-v1.6.2.zip",
+    "workflows": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-workflows-v1.6.2.zip",
+    "starters": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-starters-v1.6.2.zip",
+    "tool-guides": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-tool-guides-v1.6.2.zip"
+  },
+  "specialist_engine_index": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/discovery/specialist-engine-index.json",
+  "specialist_engine_guide": "https://raw.githubusercontent.com/Atlas-Agents-Hub/muse-hub/main/docs/collection/SPECIALIST_SCOPE_AND_ENGINES.md",
+  "homepage": "https://atlas-agents-hub.github.io/muse-hub/",
+  "downloads_page": "https://atlas-agents-hub.github.io/muse-hub/downloads.html",
+  "specialist_downloads": {
+    "coordinator": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip",
+    "software-engineer": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-software-engineer-v1.6.2.zip",
+    "model-builder": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-model-builder-v1.6.2.zip",
+    "research-evaluator": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-research-evaluator-v1.6.2.zip",
+    "creative-studio": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-creative-studio-v1.6.2.zip",
+    "adversarial-verifier": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-adversarial-verifier-v1.6.2.zip",
+    "personal-companion": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-personal-companion-v1.6.2.zip",
+    "garden-companion": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-garden-companion-v1.6.2.zip",
+    "learning-coach": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-learning-coach-v1.6.2.zip",
+    "claims-adjudicator": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-claims-adjudicator-v1.6.2.zip",
+    "reverse-engineering-researcher": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip",
+    "data-engineering-architect": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-data-engineer-v1.6.2.zip",
+    "infrastructure-reliability-engineer": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-reliability-engineer-v1.6.2.zip",
+    "automation-engineer": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-automation-engineer-v1.6.2.zip",
+    "product-interface-designer": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-product-interface-designer-v1.6.2.zip"
+  },
+  "resource_library": "https://atlas-agents-hub.github.io/muse-hub/public/index.html",
+  "journeys": {
+    "organize_your_day": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/ORGANIZE_YOUR_DAY.md",
+    "build_and_automate": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/BUILD_AND_AUTOMATE.md",
+    "create_something": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/CREATE_SOMETHING.md"
+  },
+  "executable_kits": [
+    {
+      "role": "coordinator",
+      "zip": "muse-coordinator-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip",
+      "exporter": "examples/export_coordinator_sourcekit.py"
+    },
+    {
+      "role": "software-engineer",
+      "zip": "muse-software-engineer-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-software-engineer-v1.6.2.zip",
+      "exporter": "examples/export_software_engineer_sourcekit.py"
+    },
+    {
+      "role": "model-builder",
+      "zip": "muse-model-builder-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-model-builder-v1.6.2.zip",
+      "exporter": "examples/export_model_builder_sourcekit.py"
+    },
+    {
+      "role": "claims-adjudicator",
+      "zip": "muse-claims-adjudicator-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-claims-adjudicator-v1.6.2.zip",
+      "exporter": "examples/export_claims_sourcekit.py"
+    },
+    {
+      "role": "garden-companion",
+      "zip": "muse-garden-companion-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-garden-companion-v1.6.2.zip",
+      "exporter": "examples/export_garden_sourcekit.py"
+    },
+    {
+      "role": "learning-coach",
+      "zip": "muse-learning-coach-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-learning-coach-v1.6.2.zip",
+      "exporter": "examples/export_learning_sourcekit.py"
+    },
+    {
+      "role": "reverse-engineering-researcher",
+      "zip": "muse-reverse-engineering-researcher-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip",
+      "exporter": "examples/export_reverse_sourcekit.py"
+    },
+    {
+      "role": "creative-studio",
+      "zip": "muse-creative-studio-v1.6.2.zip",
+      "download": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-creative-studio-v1.6.2.zip",
+      "exporter": "examples/export_creative_sourcekit.py"
+    }
+  ],
+  "tool_guide_count": 51,
+  "tool_guides": "docs/tools/README.md",
+  "tool_workflow_count": 12,
+  "specialist_library": "docs/collection/SPECIALIST_LIBRARY.md",
+  "specialist_libraries": {
+    "coordinator": {
+      "skills": 664,
+      "workflows": 15,
+      "tool_guides": 21,
+      "connectors": 135,
+      "task_starters": 22
+    },
+    "software-engineer": {
+      "skills": 2517,
+      "workflows": 16,
+      "tool_guides": 37,
+      "connectors": 57,
+      "task_starters": 163
+    },
+    "model-builder": {
+      "skills": 724,
+      "workflows": 99,
+      "tool_guides": 24,
+      "connectors": 28,
+      "task_starters": 174
+    },
+    "research-evaluator": {
+      "skills": 784,
+      "workflows": 57,
+      "tool_guides": 27,
+      "connectors": 50,
+      "task_starters": 101
+    },
+    "creative-studio": {
+      "skills": 519,
+      "workflows": 27,
+      "tool_guides": 22,
+      "connectors": 69,
+      "task_starters": 38
+    },
+    "adversarial-verifier": {
+      "skills": 426,
+      "workflows": 6,
+      "tool_guides": 21,
+      "connectors": 10,
+      "task_starters": 3
+    },
+    "personal-companion": {
+      "skills": 115,
+      "workflows": 15,
+      "tool_guides": 9,
+      "connectors": 108,
+      "task_starters": 37
+    },
+    "garden-companion": {
+      "skills": 25,
+      "workflows": 2,
+      "tool_guides": 9,
+      "connectors": 8,
+      "task_starters": 2
+    },
+    "learning-coach": {
+      "skills": 471,
+      "workflows": 10,
+      "tool_guides": 16,
+      "connectors": 18,
+      "task_starters": 13
+    },
+    "claims-adjudicator": {
+      "skills": 106,
+      "workflows": 7,
+      "tool_guides": 16,
+      "connectors": 16,
+      "task_starters": 4
+    },
+    "reverse-engineering-researcher": {
+      "skills": 441,
+      "workflows": 5,
+      "tool_guides": 11,
+      "connectors": 8,
+      "task_starters": 1
+    },
+    "data-engineering-architect": {
+      "skills": 373,
+      "workflows": 58,
+      "tool_guides": 21,
+      "connectors": 19,
+      "task_starters": 79
+    },
+    "infrastructure-reliability-engineer": {
+      "skills": 531,
+      "workflows": 8,
+      "tool_guides": 20,
+      "connectors": 25,
+      "task_starters": 5
+    },
+    "automation-engineer": {
+      "skills": 400,
+      "workflows": 342,
+      "tool_guides": 14,
+      "connectors": 94,
+      "task_starters": 460
+    },
+    "product-interface-designer": {
+      "skills": 285,
+      "workflows": 6,
+      "tool_guides": 24,
+      "connectors": 38,
+      "task_starters": 1
+    }
+  },
+  "skill_downloads": {
+    "format": "subject-packs",
+    "skills_per_pack_maximum": 40,
+    "entrypoint": "skills/<skill-id>/SKILL.md",
+    "directory": "https://atlas-agents-hub.github.io/muse-hub/downloads.html#skills"
+  },
+  "spaces": [
+    {
+      "id": "planner",
+      "name": "Muse Planner",
+      "specialists": [
+        "coordinator",
+        "personal-companion"
+      ],
+      "source": "examples/gtd_space",
+      "guide": "docs/spaces/MUSE_PLANNER.md",
+      "download_url": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-space-planner-v1.6.2.zip",
+      "storage": "SQLite",
+      "features": [
+        "inbox",
+        "projects",
+        "next_actions",
+        "daily_and_weekly_routines",
+        "reference_notes",
+        "calendar_focus_blocks",
+        "portable_backup_and_restore"
+      ]
+    }
+  ]
+}

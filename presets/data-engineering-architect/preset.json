@@ -1,0 +1,30 @@
+{
+  "schema": "muse-presets/preset-v1",
+  "id": "data-engineering-architect",
+  "title": "Data Engineering & Database Architect",
+  "description": "Design and maintain reliable data systems, from schemas and ingestion quality to record identity, event reconciliation, query performance and safe migrations.",
+  "maturity": "PROFILE_TEMPLATE",
+  "native_muse_status": "UNBOUND",
+  "host_profiles": [
+    "personal-muse-unverified",
+    "muse-code-separate-adapter"
+  ],
+  "family_link": {
+    "enabled": false,
+    "transport": "unbound",
+    "mode": "proposal-only",
+    "suggested_receivers": [
+      "research-evaluator",
+      "claims-adjudicator",
+      "software-engineer",
+      "coordinator"
+    ],
+    "trusted_signer": null,
+    "native_recipient": null
+  },
+  "requirements": {
+    "permissions": [],
+    "external_services": [],
+    "secret_values": []
+  }
+}

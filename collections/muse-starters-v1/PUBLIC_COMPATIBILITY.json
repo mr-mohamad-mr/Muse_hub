@@ -1,0 +1,453 @@
+{
+  "schema": "muse-collection-public-compatibility/v2",
+  "role_aliases": {
+    "data-engineer": "data-engineering-architect",
+    "reliability-engineer": "infrastructure-reliability-engineer"
+  },
+  "procedure_links": [
+    {
+      "procedure_id": "coordinator_scope_work",
+      "role": "coordinator",
+      "method": "scope-work",
+      "related_collection_skills": [
+        "scope-and-route",
+        "project-prioritization"
+      ]
+    },
+    {
+      "procedure_id": "coordinator_reconcile_interruption",
+      "role": "coordinator",
+      "method": "reconcile-interruption",
+      "related_collection_skills": [
+        "resume-without-replay"
+      ]
+    },
+    {
+      "procedure_id": "coordinator_qualify_completion",
+      "role": "coordinator",
+      "method": "qualify-completion",
+      "related_collection_skills": [
+        "bounded-review",
+        "release-readiness"
+      ]
+    },
+    {
+      "procedure_id": "software_engineer_reproduce_defect",
+      "role": "software-engineer",
+      "method": "reproduce-defect",
+      "related_collection_skills": [
+        "bug-reproduction"
+      ]
+    },
+    {
+      "procedure_id": "software_engineer_patch_and_regress",
+      "role": "software-engineer",
+      "method": "patch-and-regress",
+      "related_collection_skills": [
+        "minimal-repair",
+        "code-review"
+      ]
+    },
+    {
+      "procedure_id": "software_engineer_protect_source_custody",
+      "role": "software-engineer",
+      "method": "protect-source-custody",
+      "related_collection_skills": [
+        "source-and-custody",
+        "resume-without-replay"
+      ]
+    },
+    {
+      "procedure_id": "model_builder_qualify_training_plan",
+      "role": "model-builder",
+      "method": "qualify-training-plan",
+      "related_collection_skills": [
+        "dataset-intake",
+        "model-comparison"
+      ]
+    },
+    {
+      "procedure_id": "model_builder_train_bounded_candidate",
+      "role": "model-builder",
+      "method": "train-bounded-candidate",
+      "related_collection_skills": [
+        "analysis-notebook",
+        "data-quality-review"
+      ]
+    },
+    {
+      "procedure_id": "model_builder_distill_or_refine",
+      "role": "model-builder",
+      "method": "distill-or-refine",
+      "related_collection_skills": [
+        "model-comparison"
+      ]
+    },
+    {
+      "procedure_id": "research_evaluator_precommit_experiment",
+      "role": "research-evaluator",
+      "method": "precommit-experiment",
+      "related_collection_skills": [
+        "question-to-evidence",
+        "competing-explanations",
+        "model-comparison"
+      ]
+    },
+    {
+      "procedure_id": "research_evaluator_independently_reproduce",
+      "role": "research-evaluator",
+      "method": "independently-reproduce",
+      "related_collection_skills": [
+        "claim-audit",
+        "analysis-notebook"
+      ]
+    },
+    {
+      "procedure_id": "research_evaluator_research_synthesis",
+      "role": "research-evaluator",
+      "method": "research-synthesis",
+      "related_collection_skills": [
+        "literature-triage",
+        "change-brief"
+      ]
+    },
+    {
+      "procedure_id": "creative_studio_story_and_asset_plan",
+      "role": "creative-studio",
+      "method": "story-and-asset-plan",
+      "related_collection_skills": [
+        "creative-brief",
+        "storyboard",
+        "visual-reference"
+      ]
+    },
+    {
+      "procedure_id": "creative_studio_render_and_inspect",
+      "role": "creative-studio",
+      "method": "render-and-inspect",
+      "related_collection_skills": [
+        "continuity-review",
+        "accessible-ui"
+      ]
+    },
+    {
+      "procedure_id": "creative_studio_package_deliverable",
+      "role": "creative-studio",
+      "method": "package-deliverable",
+      "related_collection_skills": [
+        "edit-and-export"
+      ]
+    },
+    {
+      "procedure_id": "adversarial_verifier_scope_threat_model",
+      "role": "adversarial-verifier",
+      "method": "scope-threat-model",
+      "related_collection_skills": [
+        "bounded-review",
+        "code-review"
+      ]
+    },
+    {
+      "procedure_id": "adversarial_verifier_execute_negative_controls",
+      "role": "adversarial-verifier",
+      "method": "execute-negative-controls",
+      "related_collection_skills": [
+        "bug-reproduction",
+        "data-quality-review"
+      ]
+    },
+    {
+      "procedure_id": "adversarial_verifier_independent_release_review",
+      "role": "adversarial-verifier",
+      "method": "independent-release-review",
+      "related_collection_skills": [
+        "release-readiness",
+        "claim-audit"
+      ]
+    },
+    {
+      "procedure_id": "personal_companion_private_onboarding",
+      "role": "personal-companion",
+      "method": "private-onboarding",
+      "related_collection_skills": [
+        "accessibility-routine",
+        "habit-experiment"
+      ]
+    },
+    {
+      "procedure_id": "personal_companion_assist_one_day",
+      "role": "personal-companion",
+      "method": "assist-one-day",
+      "related_collection_skills": [
+        "daily-briefing",
+        "meal-plan",
+        "decision-budget"
+      ]
+    },
+    {
+      "procedure_id": "personal_companion_quiet_and_recover",
+      "role": "personal-companion",
+      "method": "quiet-and-recover",
+      "related_collection_skills": [
+        "resume-without-replay",
+        "reflection-journal"
+      ]
+    },
+    {
+      "procedure_id": "garden_companion_observe_plant",
+      "role": "garden-companion",
+      "method": "observe-plant",
+      "related_collection_skills": [
+        "garden-observe"
+      ]
+    },
+    {
+      "procedure_id": "garden_companion_plan_seasonal_batch",
+      "role": "garden-companion",
+      "method": "plan-seasonal-batch",
+      "related_collection_skills": [
+        "garden-observe",
+        "event-plan"
+      ]
+    },
+    {
+      "procedure_id": "garden_companion_review_garden_progress",
+      "role": "garden-companion",
+      "method": "review-garden-progress",
+      "related_collection_skills": [
+        "garden-observe",
+        "daily-briefing"
+      ]
+    },
+    {
+      "procedure_id": "learning_coach_ingest_and_ground",
+      "role": "learning-coach",
+      "method": "ingest-and-ground",
+      "related_collection_skills": [
+        "lecture-map",
+        "source-flashcards"
+      ]
+    },
+    {
+      "procedure_id": "learning_coach_practice_and_score",
+      "role": "learning-coach",
+      "method": "practice-and-score",
+      "related_collection_skills": [
+        "retrieval-practice",
+        "teach-back"
+      ]
+    },
+    {
+      "procedure_id": "learning_coach_schedule_due_review",
+      "role": "learning-coach",
+      "method": "schedule-due-review",
+      "related_collection_skills": [
+        "exam-plan",
+        "misconception-clinic"
+      ]
+    },
+    {
+      "procedure_id": "claims_adjudicator_receive_claim",
+      "role": "claims-adjudicator",
+      "method": "receive-claim",
+      "related_collection_skills": [
+        "claim-audit"
+      ]
+    },
+    {
+      "procedure_id": "claims_adjudicator_adjudicate_scope",
+      "role": "claims-adjudicator",
+      "method": "adjudicate-scope",
+      "related_collection_skills": [
+        "claim-audit",
+        "bounded-review"
+      ]
+    },
+    {
+      "procedure_id": "claims_adjudicator_preserve_correction",
+      "role": "claims-adjudicator",
+      "method": "preserve-correction",
+      "related_collection_skills": [
+        "source-and-custody",
+        "change-brief"
+      ]
+    },
+    {
+      "procedure_id": "reverse_engineering_researcher_admit_target_and_sandbox",
+      "role": "reverse-engineering-researcher",
+      "method": "admit-target-and-sandbox",
+      "related_collection_skills": [
+        "bounded-review",
+        "source-and-custody"
+      ]
+    },
+    {
+      "procedure_id": "reverse_engineering_researcher_observe_and_reconstruct",
+      "role": "reverse-engineering-researcher",
+      "method": "observe-and-reconstruct",
+      "related_collection_skills": [
+        "api-contract",
+        "competing-explanations"
+      ]
+    },
+    {
+      "procedure_id": "reverse_engineering_researcher_inspect_protocol_and_sample",
+      "role": "reverse-engineering-researcher",
+      "method": "inspect-protocol-and-sample",
+      "related_collection_skills": [
+        "data-quality-review",
+        "claim-audit"
+      ]
+    },
+    {
+      "procedure_id": "data_engineering_architect_profile_dataset",
+      "role": "data-engineering-architect",
+      "method": "profile-dataset",
+      "related_collection_skills": [
+        "dataset-intake",
+        "data-quality-review"
+      ]
+    },
+    {
+      "procedure_id": "data_engineering_architect_validate_schema",
+      "role": "data-engineering-architect",
+      "method": "validate-schema",
+      "related_collection_skills": [
+        "schema-evolution"
+      ]
+    },
+    {
+      "procedure_id": "data_engineering_architect_plan_migration",
+      "role": "data-engineering-architect",
+      "method": "plan-migration",
+      "related_collection_skills": [
+        "incremental-pipeline",
+        "schema-evolution",
+        "query-plan-review"
+      ]
+    },
+    {
+      "procedure_id": "infrastructure_reliability_engineer_budget_reliability",
+      "role": "infrastructure-reliability-engineer",
+      "method": "budget-reliability",
+      "related_collection_skills": [
+        "service-objectives",
+        "capacity-planning"
+      ]
+    },
+    {
+      "procedure_id": "infrastructure_reliability_engineer_triage_incident",
+      "role": "infrastructure-reliability-engineer",
+      "method": "triage-incident",
+      "related_collection_skills": [
+        "incident-triage"
+      ]
+    },
+    {
+      "procedure_id": "infrastructure_reliability_engineer_verify_recovery",
+      "role": "infrastructure-reliability-engineer",
+      "method": "verify-recovery",
+      "related_collection_skills": [
+        "effect-reconciliation",
+        "release-readiness"
+      ]
+    },
+    {
+      "procedure_id": "automation_engineer_map_workflow",
+      "role": "automation-engineer",
+      "method": "map-workflow",
+      "related_collection_skills": [
+        "automation-contract",
+        "project-prioritization"
+      ]
+    },
+    {
+      "procedure_id": "automation_engineer_verify_idempotency",
+      "role": "automation-engineer",
+      "method": "verify-idempotency",
+      "related_collection_skills": [
+        "effect-reconciliation"
+      ]
+    },
+    {
+      "procedure_id": "automation_engineer_stage_adapter",
+      "role": "automation-engineer",
+      "method": "stage-adapter",
+      "related_collection_skills": [
+        "api-contract",
+        "service-playbook"
+      ]
+    },
+    {
+      "procedure_id": "product_interface_designer_map_journey",
+      "role": "product-interface-designer",
+      "method": "map-journey",
+      "related_collection_skills": [
+        "customer-discovery",
+        "interaction-state-coverage"
+      ]
+    },
+    {
+      "procedure_id": "product_interface_designer_audit_controls",
+      "role": "product-interface-designer",
+      "method": "audit-controls",
+      "related_collection_skills": [
+        "design-token-audit",
+        "accessible-ui"
+      ]
+    },
+    {
+      "procedure_id": "product_interface_designer_verify_handback",
+      "role": "product-interface-designer",
+      "method": "verify-handback",
+      "related_collection_skills": [
+        "interaction-state-coverage",
+        "release-readiness"
+      ]
+    },
+    {
+      "procedure_id": "evidence_audit",
+      "role": "shared",
+      "method": "evidence_audit",
+      "related_collection_skills": [
+        "claim-audit",
+        "source-and-custody"
+      ]
+    },
+    {
+      "procedure_id": "safe_resume",
+      "role": "shared",
+      "method": "safe_resume",
+      "related_collection_skills": [
+        "resume-without-replay"
+      ]
+    },
+    {
+      "procedure_id": "research_verification",
+      "role": "shared",
+      "method": "research_verification",
+      "related_collection_skills": [
+        "question-to-evidence",
+        "literature-triage"
+      ]
+    },
+    {
+      "procedure_id": "consent_and_effects",
+      "role": "shared",
+      "method": "consent_and_effects",
+      "related_collection_skills": [
+        "automation-contract",
+        "effect-reconciliation"
+      ]
+    },
+    {
+      "procedure_id": "quality_handoff",
+      "role": "shared",
+      "method": "quality_handoff",
+      "related_collection_skills": [
+        "release-readiness",
+        "bounded-review"
+      ]
+    }
+  ]
+}

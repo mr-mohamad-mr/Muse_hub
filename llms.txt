@@ -1,0 +1,66 @@
+# Muse Hub
+
+> Muse Hub is an open-source toolkit for Meta's Muse AI personal assistant, bringing together AI agent skills, workflow automation, custom tools and service connectors. Download 15 specialist assistants with Main and three subchats, choose from 5242 skills, 396 workflows and 558 task starters, and browse 273 connector guides. Explore Companion Home, persistent notes, Studio, Arcade, terminal tools, custom skill packs and Muse Hub setup guides and official Meta documentation.
+
+## Start here
+
+- [All downloads](https://atlas-agents-hub.github.io/muse-hub/downloads.html)
+- [Muse Hub](https://atlas-agents-hub.github.io/muse-hub/)
+- [Repository](https://github.com/Atlas-Agents-Hub/muse-hub)
+- [Get started](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/GETTING_STARTED.md)
+- [Choose a specialist](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/DOWNLOAD_A_SPECIALIST.md)
+- [Terminal guide](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/TERMINAL.md)
+- [Documentation](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/README.md)
+- [Current release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/latest)
+- [v1.6.2 packages](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2)
+- [Checksums](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS)
+
+## Journeys and discovery
+
+- [Organize your day](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/ORGANIZE_YOUR_DAY.md)
+- [Build and automate](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/BUILD_AND_AUTOMATE.md)
+- [Create something](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/journeys/CREATE_SOMETHING.md)
+- [Resource library](https://atlas-agents-hub.github.io/muse-hub/public/index.html)
+- [Computer tools](https://atlas-agents-hub.github.io/muse-hub/public/index.html?route=desktop)
+- [Companion projects](https://atlas-agents-hub.github.io/muse-hub/public/index.html?route=companion)
+
+## Individual specialist homes
+
+- [Software Engineer](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/software-engineer/INSTALL.md)
+- [Data Engineering & Database Architect](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/data-engineering-architect/INSTALL.md)
+- [Automation Engineer](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/automation-engineer/INSTALL.md)
+- [Infrastructure & Reliability Engineer](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/infrastructure-reliability-engineer/INSTALL.md)
+- [Research Evaluator](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/research-evaluator/INSTALL.md)
+- [Claims Adjudicator](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/claims-adjudicator/INSTALL.md)
+- [Adversarial Verifier](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/adversarial-verifier/INSTALL.md)
+- [Reverse Engineering & Security Researcher](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/reverse-engineering-researcher/INSTALL.md)
+- [Creative Studio](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/creative-studio/INSTALL.md)
+- [Product & Interface Designer](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/product-interface-designer/INSTALL.md)
+- [Model Builder](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/model-builder/INSTALL.md)
+- [Learning Coach](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/learning-coach/INSTALL.md)
+- [Personal Companion](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/personal-companion/INSTALL.md)
+- [Garden Companion](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/garden-companion/INSTALL.md)
+- [Coordinator](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/presets/coordinator/INSTALL.md)
+
+## Skills, workflows, and tools
+
+- [Muse AI skills](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/SKILLS.md)
+- [Muse workflows](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/WORKFLOWS.md)
+- [Task starters](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/collections/muse-starters-v1/CATALOG.md)
+- [Find and build a custom pack](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/collection/FIND_AND_BUILD.md)
+- [Specialist tools](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/collection/SPECIALIST_QUICKSTART.md)
+- [Connector directory](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/connectors/README.md)
+- [Companion Home](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/COMPANION_HOME.md)
+- [Daily Desk](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/spaces/DAILY_DESK.md)
+- [Muse Task Board](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/spaces/TASK_BOARD.md)
+- [Muse Planner](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/spaces/MUSE_PLANNER.md)
+- [Family Link](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/FAMILY_LINK.md)
+- [Setup and saved data](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/INSTALL_AND_PERSISTENCE.md)
+- [Guide for assistants](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/discovery/AI_AGENT_GUIDE.md)
+- [Capabilities](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/CAPABILITIES.md)
+- [Security](https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/SECURITY.md)
+## Choose a resource
+
+Specialist ZIPs include instructions, subchat guides, selected skills, workflows, and a first task. Use the guides directly in Muse; use Python 3.12+ for the optional toolkit commands.
+
+Start with a journey for the task, then follow the setup guide for each tool or service you choose. Search the library by task or specialist; preview and build a custom pack when you want a focused set of skills and workflows.

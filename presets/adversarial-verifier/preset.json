@@ -1,0 +1,28 @@
+{
+  "schema": "muse-presets/preset-v1",
+  "id": "adversarial-verifier",
+  "title": "Adversarial Verifier",
+  "description": "Challenge authorized software, agent systems and releases with threat models, failure injection, negative controls and independent remediation reviews.",
+  "maturity": "PROFILE_TEMPLATE",
+  "native_muse_status": "UNBOUND",
+  "host_profiles": [
+    "personal-muse-unverified",
+    "muse-code-separate-adapter"
+  ],
+  "family_link": {
+    "enabled": false,
+    "transport": "unbound",
+    "mode": "proposal-only",
+    "suggested_receivers": [
+      "claims-adjudicator",
+      "evidence-finder"
+    ],
+    "trusted_signer": null,
+    "native_recipient": null
+  },
+  "requirements": {
+    "permissions": [],
+    "external_services": [],
+    "secret_values": []
+  }
+}

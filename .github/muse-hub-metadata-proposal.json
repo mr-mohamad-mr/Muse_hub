@@ -1,0 +1,21 @@
+{
+  "description": "Muse AI skills, specialist assistants, workflows and connectors. Explore terminal tools, creative workspaces, planning guides and community projects.",
+  "homepage": "https://atlas-agents-hub.github.io/muse-hub/",
+  "product_name": "Muse Hub",
+  "repository": "Atlas-Agents-Hub/muse-hub",
+  "schema": "muse-hub/github-metadata/v2",
+  "topics": [
+    "muse-hub",
+    "muse-ai",
+    "meta-ai",
+    "ai-assistants",
+    "ai-agent-skills",
+    "agent-workflows",
+    "assistant-templates",
+    "mcp",
+    "automation",
+    "developer-tools",
+    "python",
+    "open-source"
+  ]
+}

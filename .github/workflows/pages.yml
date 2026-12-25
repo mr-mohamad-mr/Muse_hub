@@ -1,0 +1,64 @@
+name: Publish Muse Hub website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: muse-hub-pages
+  cancel-in-progress: false
+
+jobs:
+  website:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check website and release directory
+        run: |
+          python -B scripts/check_public.py
+          python -B scripts/render_downloads.py --check
+      - name: Require the published packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          release_tag="$(python -c 'import json; print(json.load(open("presets/catalog.json"))["release"])')"
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$release_tag" > "$RUNNER_TEMP/release.json"
+          tag_head="$(gh api "repos/$GITHUB_REPOSITORY/commits/$release_tag" --jq .sha)"
+          gh release download "$release_tag" --repo "$GITHUB_REPOSITORY" \
+            --pattern SHA256SUMS --pattern RELEASE_MANIFEST.json --dir "$RUNNER_TEMP/muse-release"
+          python -B scripts/check_website_release_scope.py --release-head "$tag_head" --website-head "$GITHUB_SHA"
+          python -B scripts/check_release_links.py "$RUNNER_TEMP/release.json" \
+            --manifest "$RUNNER_TEMP/muse-release/RELEASE_MANIFEST.json" \
+            --checksums "$RUNNER_TEMP/muse-release/SHA256SUMS" \
+            --expected-head "$tag_head" --tag-head "$tag_head"
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: hub/site
+  deploy:
+    needs: website
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

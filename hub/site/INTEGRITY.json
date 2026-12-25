@@ -1,0 +1,222 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1318,
+      "sha256": "d53096f91223fa421ad8d5ebedffc0bc257053fe7583fc8a55a2b4b71a9c29fb"
+    },
+    "downloads.html": {
+      "bytes": 34811,
+      "sha256": "aba36175b1871c22ece8705bb36742f3864aa1bed48a5534659968f5c9ae0477"
+    },
+    "downloads.js": {
+      "bytes": 11754,
+      "sha256": "1a8a571679240064ed9ede82eb7a2f1b9fd7fd02add052b2fe20f3fa6c91d8d6"
+    },
+    "downloads.json": {
+      "bytes": 5908473,
+      "sha256": "2fbfabae2ab11ccd2ab49ce5a712144728a7215348741c9fa00be75965cf1fad"
+    },
+    "experience.css": {
+      "bytes": 45958,
+      "sha256": "687d68b8c068f7f4afe42cafcc0329976ea43ffffce69430cae1bdc37f9de68f"
+    },
+    "index.html": {
+      "bytes": 52785,
+      "sha256": "2eccb3adba8064dbe416266fdbb5b64910a847c0a04d07b76b211d3f8e5d3a50"
+    },
+    "library/business-projects-001.html": {
+      "bytes": 168365,
+      "sha256": "b3a0d444bae1d9b3c548b59f86daf8e85999c46f37d7122dd5a15bf46ddc086e"
+    },
+    "library/business-projects-002.html": {
+      "bytes": 167857,
+      "sha256": "b1fb5994b8546aba9b18ef3b044bfae777e033035824b5c1b324c46947b34dc1"
+    },
+    "library/business-projects-003.html": {
+      "bytes": 153754,
+      "sha256": "43c8368b045ee07edf828724a14b6d2c711461900e4d822b82a5c1e5a2ec5f31"
+    },
+    "library/creative-games-001.html": {
+      "bytes": 164733,
+      "sha256": "19d815b73707fdb79944c783eaf586931bcadb832f3ac53c6073358600864df3"
+    },
+    "library/creative-games-002.html": {
+      "bytes": 117920,
+      "sha256": "fdb611494b1a056d871fca4985334f42f253c4b49bcdcdaa7ef5b371cc52592a"
+    },
+    "library/data-ai-001.html": {
+      "bytes": 170381,
+      "sha256": "9b8b86c6676c1c4de54ca7dffd93aa25cdb1f0c93142c08571feee4ad34a713e"
+    },
+    "library/data-ai-002.html": {
+      "bytes": 169684,
+      "sha256": "68af64a07909531bfe6c4351fea21a8789099bf5645b890eb9f579f7edb0825a"
+    },
+    "library/data-ai-003.html": {
+      "bytes": 167448,
+      "sha256": "a0b941848c280c957e88e1213ff676a70120852db02e231bcd9596be2bd50d2f"
+    },
+    "library/data-ai-004.html": {
+      "bytes": 121986,
+      "sha256": "534856c231573d18749d7df155c31af038358f68d0339f0e93230893bd94d515"
+    },
+    "library/design-visualization-001.html": {
+      "bytes": 133017,
+      "sha256": "d1c29c00d7b282505eb021f914acd6bd7bd3a780891db0e0fe672511a24041dd"
+    },
+    "library/home-travel-001.html": {
+      "bytes": 12143,
+      "sha256": "417db91a54702fdd920785888a3a7d658d6953b4709a435923aa8aeef2ddd1b5"
+    },
+    "library/infrastructure-reliability-001.html": {
+      "bytes": 169637,
+      "sha256": "f5a048cf3f897bc1787f5f308a5d61c24c21df6af8a7edd0965c6c5252c1fe41"
+    },
+    "library/infrastructure-reliability-002.html": {
+      "bytes": 170060,
+      "sha256": "6451ed1131fc61489e2e736596ea9c1ff364d398c004c199a48dcd52bd56208f"
+    },
+    "library/infrastructure-reliability-003.html": {
+      "bytes": 110913,
+      "sha256": "0177624486070b9bd076432b0ed4335df9151a38c6fcc7ad0763f1e3c6f0ae88"
+    },
+    "library/learning-study-001.html": {
+      "bytes": 61003,
+      "sha256": "54dc8c65fc851d5683e5eef0ec81bee12e55d78efab046ea217f75a8a21469a9"
+    },
+    "library/personal-planning-001.html": {
+      "bytes": 80365,
+      "sha256": "509bbc214d1a2c66e2ce98bb2d710336e4b14d5bed14d19eedfd56b38ec50ee6"
+    },
+    "library/research-science-001.html": {
+      "bytes": 166034,
+      "sha256": "b0609e5594fb434cebb13e03ad6f170c3a006d33d4734106b8254a56b587f52f"
+    },
+    "library/research-science-002.html": {
+      "bytes": 184603,
+      "sha256": "9a26f87221a2e6de51895371e7401e5361e3f193325ee874bbc891ee934e4690"
+    },
+    "library/research-science-003.html": {
+      "bytes": 15466,
+      "sha256": "bc3af2b23ed68a8b8a88a6b47e6ffa16b62547be5ccb538d7ff2c6c5f6a2a4b4"
+    },
+    "library/security-001.html": {
+      "bytes": 160034,
+      "sha256": "f9c520721f372ac1d2ae312a50ae5a35454ec6c5f421f6db8f0447966fa113d5"
+    },
+    "library/security-002.html": {
+      "bytes": 163946,
+      "sha256": "ea6117166700f40b58ab0c2ed362a84c91a98e0c8c4fab18feb48855c9901212"
+    },
+    "library/security-003.html": {
+      "bytes": 25719,
+      "sha256": "2ce154dc16093d12ebe183c6ec16ed50837c235a66f1c20f3d72efdce1620266"
+    },
+    "library/software-automation-001.html": {
+      "bytes": 168982,
+      "sha256": "34d9b9fb047552424f9c4a50bed328ea29a7113a94cc975557c68d285d17a7f8"
+    },
+    "library/software-automation-002.html": {
+      "bytes": 168334,
+      "sha256": "978e9ae788439d4b7ff220a11a75a36f632711f5be3b29e2e727a31437313096"
+    },
+    "library/software-automation-003.html": {
+      "bytes": 166659,
+      "sha256": "3c3c5fbfa20b94ca23f27188f46ca1f8c6a11490f878ce333be6f7f6ffc00445"
+    },
+    "library/software-automation-004.html": {
+      "bytes": 169039,
+      "sha256": "563b8c26f098735cfdf13013ee05088b5ff7892d46a62864351cc796e8d2d0bb"
+    },
+    "library/software-automation-005.html": {
+      "bytes": 165359,
+      "sha256": "3438685d6235c97bb0b8dd75af65972b99161590feee04dc451653d52296a980"
+    },
+    "library/software-automation-006.html": {
+      "bytes": 168234,
+      "sha256": "8f4b905f6d14987cae3f1fd96f78fcb9138c2aecf4dad4bb2faf766a3d5e5425"
+    },
+    "library/software-automation-007.html": {
+      "bytes": 166810,
+      "sha256": "e1b852a8b1c375d5e945a8a30fcfee8eb1a98259826dfd74a8711587f1aa83a2"
+    },
+    "library/software-automation-008.html": {
+      "bytes": 167539,
+      "sha256": "fbce91a2a491182a88317e11238b017f953b645a135d6712b85764d0e69a4e6f"
+    },
+    "library/software-automation-009.html": {
+      "bytes": 167600,
+      "sha256": "8b699503ff6f4b930cde25a05e997d563a290fab463f45c8d515a6341c4bf7da"
+    },
+    "library/software-automation-010.html": {
+      "bytes": 168020,
+      "sha256": "e1e149833386888362d4b5c09d56c0218bb40585f1ede37f7978cb12d9839270"
+    },
+    "library/software-automation-011.html": {
+      "bytes": 160400,
+      "sha256": "4c6cace5b048cb418e14404844df1611828797e210a4ec30a69d4c0bda57c04e"
+    },
+    "library/software-automation-012.html": {
+      "bytes": 98973,
+      "sha256": "7ea0cc26f73b265fb00efcbe5e3ea2c3d605b89a8a25ceb7dcb4f0c6eed90ab2"
+    },
+    "library/using-muse-001.html": {
+      "bytes": 11778,
+      "sha256": "0e55b3d6b706141d6d82257f88c5a1aae4e1c057876d7251752abac0ef6e7d17"
+    },
+    "muse-mark.png": {
+      "bytes": 17237,
+      "sha256": "390c375859eafa2f278a13ca1c8308501084bc7de22fcfcbb3310aba0c87600e"
+    },
+    "planner-desktop.png": {
+      "bytes": 42919,
+      "sha256": "60e72cd0f2bf9e7f069bb0c69d277eada63145fc5d85ddfe9edfe59e9c7504ec"
+    },
+    "planner-mobile.png": {
+      "bytes": 17373,
+      "sha256": "67383aa3f21d9b55762ea7ba210267713918e15f4a4f4ac58c89f24c697c3f15"
+    },
+    "public/app.js": {
+      "bytes": 16493,
+      "sha256": "40e8d9bb2988e9a200b111c492bb484546cf1ce81129c2ce77e2363eb654d3bf"
+    },
+    "public/catalog.json": {
+      "bytes": 5922,
+      "sha256": "e949a58e2026f5d16760fd029c90c61c0e42957a1be43ac39236948bb7a6788e"
+    },
+    "public/index.html": {
+      "bytes": 19455,
+      "sha256": "c401662a14b983df9cd36d2ba9644964eef5453103a65083c2758174e9e6a3f0"
+    },
+    "public/styles.css": {
+      "bytes": 22165,
+      "sha256": "5c67eb1740e7ce7329c8ad2e6271cf4c1e2067ce0663ea6fd5113971421653ef"
+    },
+    "roles.json": {
+      "bytes": 10170,
+      "sha256": "74155645159d808e6f0f50451ad95cc64436839ba2e7170671e5ea0f18cb06f4"
+    },
+    "site.css": {
+      "bytes": 85083,
+      "sha256": "775d6afb5b7d60f2a0602e4cfeb3aa2c4f9174405303f0904f2f54e34adb1396"
+    },
+    "site.js": {
+      "bytes": 9783,
+      "sha256": "e9cbadac881d2242e2e82bb35ba275e106466f3e543d03490346f8a19617d9ae"
+    },
+    "sitemap.xml": {
+      "bytes": 3839,
+      "sha256": "ab683d1fc81b0d595b61f9987c450003529f1f729ddad224eb330e3e5475bc51"
+    },
+    "social-card.png": {
+      "bytes": 147807,
+      "sha256": "6b48af3542fb4793e87dc56c178d4445b84291b2649739fd645e4f6d8f25a5ab"
+    },
+    "llms.txt": {
+      "bytes": 1127,
+      "sha256": "4647fc326f2870e41ec4b875beb7d93e3a9db6396e64bf665aba5dfe585181af"
+    }
+  },
+  "schema": "muse-hub/public-website-overlay/v1",
+  "source_kind": "STATIC_WEBSITE"
+}

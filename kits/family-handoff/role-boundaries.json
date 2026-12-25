@@ -1,0 +1,222 @@
+{
+  "native_actor_identity": "NOT_ESTABLISHED",
+  "real_replay_ledger": "NOT_PRESENT",
+  "recipient_host_authentication": "NOT_ESTABLISHED",
+  "role_count": 15,
+  "role_ids": [
+    "coordinator",
+    "software-engineer",
+    "model-builder",
+    "research-evaluator",
+    "creative-studio",
+    "adversarial-verifier",
+    "personal-companion",
+    "garden-companion",
+    "learning-coach",
+    "claims-adjudicator",
+    "reverse-engineering-researcher",
+    "data-engineering-architect",
+    "infrastructure-reliability-engineer",
+    "automation-engineer",
+    "product-interface-designer"
+  ],
+  "roles": {
+    "adversarial-verifier": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/adversarial-verifier/preset.json",
+      "profile_sha256": "462d9de206cd7b8977b09afa6e70dda5ff4b248d08ece862c743f4f0f26d9aa8",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "claims-adjudicator",
+        "evidence-finder"
+      ],
+      "transport": "unbound"
+    },
+    "automation-engineer": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/automation-engineer/preset.json",
+      "profile_sha256": "f992650ccd989b4811d095ecbdab710fbddb927a4d885c5a95ece4423765ae5a",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "coordinator",
+        "software-engineer",
+        "claims-adjudicator",
+        "adversarial-verifier"
+      ],
+      "transport": "unbound"
+    },
+    "claims-adjudicator": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/claims-adjudicator/preset.json",
+      "profile_sha256": "ea27a5773957a6c21043f20b94de2394183d6fe8a58f6228b256d1cbcae431e1",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "evidence-finder",
+        "adversarial-verifier"
+      ],
+      "transport": "unbound"
+    },
+    "coordinator": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/coordinator/preset.json",
+      "profile_sha256": "2b1ea7c098a64ce1e92e053b68bbb4957571a0e40c1862d6e8d0dcb214e06142",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "software-engineer",
+        "research-evaluator",
+        "claims-adjudicator",
+        "evidence-finder"
+      ],
+      "transport": "unbound"
+    },
+    "creative-studio": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/creative-studio/preset.json",
+      "profile_sha256": "9d40e6e1d997f5d4fafd2fa1ad3924546da9ac2a8fdbdaab74cdb33120bffd04",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "adversarial-verifier",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    },
+    "data-engineering-architect": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/data-engineering-architect/preset.json",
+      "profile_sha256": "9c7aca8c1babe6a724bb429baa1d8fdd6a29d4b5e608ac338a8ff46d98b66ba1",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "research-evaluator",
+        "claims-adjudicator",
+        "software-engineer",
+        "coordinator"
+      ],
+      "transport": "unbound"
+    },
+    "garden-companion": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/garden-companion/preset.json",
+      "profile_sha256": "c073dbee4ace0f399f51ef9dfec8c94872e75d1248f602e5a1dfb0ebd2fa67c3",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "evidence-finder",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    },
+    "infrastructure-reliability-engineer": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/infrastructure-reliability-engineer/preset.json",
+      "profile_sha256": "6622cf789e309d894075a20b51059b58dda43f08d0f943fefa18e475050a6b5f",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "coordinator",
+        "adversarial-verifier",
+        "claims-adjudicator",
+        "software-engineer"
+      ],
+      "transport": "unbound"
+    },
+    "learning-coach": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/learning-coach/preset.json",
+      "profile_sha256": "998490c813a70a28b9bc45ed894f1b73b2ce8e6f3fa6c398cb50347af1178129",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "research-evaluator",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    },
+    "model-builder": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/model-builder/preset.json",
+      "profile_sha256": "be0dabaeb45b6914f2019f7e0312fc37e1246d23aa8c056e09bfa53e3285684b",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "research-evaluator",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    },
+    "personal-companion": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/personal-companion/preset.json",
+      "profile_sha256": "8e2ab02cb1ef038ae43974cb77e1effdd69142a75ed37848735fff68aa7bb568",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "evidence-finder",
+        "research-evaluator"
+      ],
+      "transport": "unbound"
+    },
+    "product-interface-designer": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/product-interface-designer/preset.json",
+      "profile_sha256": "54903de1a68a25506ef0fa3b10a76ff643b94a12f2c0a050f7f02a6fb7618c2c",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "creative-studio",
+        "software-engineer",
+        "claims-adjudicator",
+        "coordinator"
+      ],
+      "transport": "unbound"
+    },
+    "research-evaluator": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/research-evaluator/preset.json",
+      "profile_sha256": "938efe7a27d3891f05e063cf4f7c9c132430ac87220308fdd24c9701b2cc6727",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "model-builder",
+        "claims-adjudicator",
+        "evidence-finder"
+      ],
+      "transport": "unbound"
+    },
+    "reverse-engineering-researcher": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/reverse-engineering-researcher/preset.json",
+      "profile_sha256": "88d21bec06900d4f3d8fbdbc0ae10b48f9e2418eb944aa52da830a764fc1005f",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "evidence-finder",
+        "adversarial-verifier",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    },
+    "software-engineer": {
+      "effect_authorized": false,
+      "enabled": false,
+      "profile_path": "presets/software-engineer/preset.json",
+      "profile_sha256": "c92b781e2456a6ef3366da40217a0860f5cd4a6bbe79e535e110989e1240d5e8",
+      "recipient_authenticated": false,
+      "suggested_receivers": [
+        "adversarial-verifier",
+        "claims-adjudicator"
+      ],
+      "transport": "unbound"
+    }
+  },
+  "schema": "muse-hub/h12-family-role-boundaries/v1",
+  "scope": "OFFLINE_PROJECTION_NOT_NATIVE_IDENTITY",
+  "source_catalog": "presets/catalog.json",
+  "source_catalog_sha256": "f3c186454e722099255bdfc4ef08fceb5756b418a45599f8ba5e3b5e341e8cc1",
+  "transport_enabled": false
+}

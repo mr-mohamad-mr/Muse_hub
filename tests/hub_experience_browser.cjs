@@ -79,6 +79,20 @@ async function navigate(relative, enhanced = true) {
   if (enhanced && new URL(target).pathname.includes('/public/')) await wait('document.body.classList.contains("directory-ready")');
   if (enhanced && new URL(target).pathname.endsWith('/downloads.html')) await wait('document.body.classList.contains("downloads-ready")');
 }
+// A click that follows a link starts a navigation; reading the page before the
+// new document has loaded races the old page (seen as an undefined heading on CI).
+async function waitForNavigation(previousLoad, pathSuffix) {
+  const until = Date.now() + 8000;
+  while (Date.now() < until) {
+    if (loaded > previousLoad) {
+      try {
+        if (await evaluate('document.readyState === "complete" && location.pathname.endsWith(' + q(pathSuffix) + ') && !!document.querySelector("main h1")')) return;
+      } catch (error) { /* the old execution context can vanish mid-navigation */ }
+    }
+    await pause(30);
+  }
+  throw Error('Navigation to ' + pathSuffix + ' was not observed');
+}
 async function click(selector) {
   const element = 'document.querySelector(' + q(selector) + ')';
   let box;
@@ -269,7 +283,9 @@ async function runChecks() {
         'Goal links must be visible and touch sized: '+JSON.stringify(state));
       assert(state.pageWidth<=viewport+1,'No horizontal scrolling: '+JSON.stringify(state));
       if (viewport===390 || viewport===1440) await screenshot('goal-discovery-'+viewport+'.png');
+      const beforeGoal = loaded;
       await click('.catalog-goal-links a:nth-child(2)');
+      await waitForNavigation(beforeGoal, '/library/research-science-001.html');
       assert.equal(await evaluate('document.querySelector("main h1")?.textContent.trim()'), 'Research & science');
       assert((await evaluate('location.pathname')).endsWith('/library/research-science-001.html'));
       results.push({viewport,goals:state.links.length,navigated:true});

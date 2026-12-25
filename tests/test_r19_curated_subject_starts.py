@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import render_downloads  # noqa: E402
 
-GITHUB_PREFIX = "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/"
+GITHUB_PREFIX = "https://github.com/mr-mohamad-mr/Muse_hub/blob/main/"
 
 
 class SubjectStartQuality(unittest.TestCase):

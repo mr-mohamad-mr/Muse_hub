@@ -7,7 +7,7 @@ Build a specialist kit, search the skill library, or run a local Muse Hub tool. 
 Use Python 3.12+ for the repository tools. Git is needed to clone the project and for workflows that work on repositories. Commands below work in PowerShell, macOS Terminal, and Linux shells; use `python3` if that is your Python command.
 
 ```sh
-git clone https://github.com/Atlas-Agents-Hub/muse-hub.git
+git clone https://github.com/mr-mohamad-mr/Muse_hub.git
 cd muse-hub
 python -B quickstart.py --all
 ```

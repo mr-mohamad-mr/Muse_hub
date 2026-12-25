@@ -78,7 +78,7 @@ Choose `data-engineer`, `reliability-engineer`, `automation-engineer` or `produc
 
 ## Compare examples
 
-`reports/` contains the calculated results of the included examples. Use their inputs and output shapes to prepare your own records. `SPECIALISTS.json` lists the full specialist catalog; get complete specialist downloads from [Muse Hub](https://atlas-agents-hub.github.io/muse-hub/downloads.html).
+`reports/` contains the calculated results of the included examples. Use their inputs and output shapes to prepare your own records. `SPECIALISTS.json` lists the full specialist catalog; get complete specialist downloads from [Muse Hub](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html).
 
 `BUNDLE_MANIFEST.json` records each file's checksum. Every nested ZIP includes its own manifest.
 """.encode()

@@ -4,7 +4,7 @@ This toolkit includes all 15 specialists, the skill and workflow collection, and
 
 ## Use a specialist with Muse
 
-Open [Getting started](docs/GETTING_STARTED.md), choose a specialist, and give Muse its kit together with your current task. The [download directory](https://atlas-agents-hub.github.io/muse-hub/downloads.html) offers specialist kits, workflow downloads, individual starter skills, and subject packs for the expanded skill library. Every skill has its own searchable entry, guide link, and exact file path inside its download.
+Open [Getting started](docs/GETTING_STARTED.md), choose a specialist, and give Muse its kit together with your current task. The [download directory](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html) offers specialist kits, workflow downloads, individual starter skills, and subject packs for the expanded skill library. Every skill has its own searchable entry, guide link, and exact file path inside its download.
 
 ## Build from a Space template
 
@@ -32,4 +32,4 @@ Add a specialist filter such as `--role data-engineering-architect` to narrow th
 
 ## Check your download
 
-Compare the ZIP's SHA-256 digest with `SHA256SUMS` on the [v1.6.2 release page](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2). Keep the extracted toolkit in its own folder so updates preserve your existing work.
+Compare the ZIP's SHA-256 digest with `SHA256SUMS` on the [v1.6.2 release page](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2). Keep the extracted toolkit in its own folder so updates preserve your existing work.

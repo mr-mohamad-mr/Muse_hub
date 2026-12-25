@@ -83,7 +83,7 @@ Save revised briefs and outputs in separate folders so you can compare them. For
 
 In the **Arcade**, try **Signal Trail**: choose the highlighted tile with touch, a click or keys **1–4**. The game keeps its progress in your browser. Follow the [Companion Home guide](../COMPANION_HOME.md#explore-the-five-rooms) to open the room tour or launch the workspace with saved notes.
 
-For another starting point, explore [companion and creative projects](https://atlas-agents-hub.github.io/muse-hub/public/index.html?route=companion). Start with Muse Planner or the Muse Hub setup guide.
+For another starting point, explore [companion and creative projects](https://mr-mohamad-mr.github.io/Muse_hub/public/index.html?route=companion). Start with Muse Planner or the Muse Hub setup guide.
 
 ## Your first useful result
 

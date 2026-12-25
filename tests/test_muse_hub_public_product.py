@@ -10,8 +10,8 @@ from muse_collection import load_collection
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 TICK=chr(96)
-REPO="https://github.com/Atlas-Agents-Hub/muse-hub"
-SITE="https://atlas-agents-hub.github.io/muse-hub/"
+REPO="https://github.com/mr-mohamad-mr/Muse_hub"
+SITE="https://mr-mohamad-mr.github.io/Muse_hub/"
 VERSION=json.loads((ROOT/"presets/catalog.json").read_bytes())["release"]
 RELEASE=REPO+"/releases/tag/"+VERSION
 DOWNLOAD=REPO+"/releases/download/"+VERSION+"/"
@@ -102,16 +102,16 @@ class MuseHubPublicProduct(unittest.TestCase):
         for link in links:
             parsed=urlsplit(link)
             with self.subTest(link=link):
-                self.assertIn(parsed.hostname, {"github.com", "raw.githubusercontent.com", "atlas-agents-hub.github.io"})
+                self.assertIn(parsed.hostname, {"github.com", "raw.githubusercontent.com", "mr-mohamad-mr.github.io"})
                 self.assertIsNone(parsed.username)
                 self.assertIsNone(parsed.password)
-                if parsed.hostname=="atlas-agents-hub.github.io":
+                if parsed.hostname=="mr-mohamad-mr.github.io":
                     self.assertTrue(parsed.path.startswith("/muse-hub/"))
 
     def test_repository_metadata_describes_the_product_and_search_topics(self):
         metadata=json.loads(read('.github/muse-hub-metadata-proposal.json'))
         self.assertEqual(metadata['product_name'],'Muse Hub')
-        self.assertEqual(metadata['repository'],'Atlas-Agents-Hub/muse-hub')
+        self.assertEqual(metadata['repository'],'mr-mohamad-mr/Muse_hub')
         self.assertEqual(metadata['homepage'],SITE)
         self.assertEqual(metadata['schema'],'muse-hub/github-metadata/v2')
         self.assertLessEqual(len(metadata['description']),160)

@@ -2,7 +2,7 @@
 
 Turn complex goals into scoped work across specialists: sequence dependencies, manage owner approvals and resources, recover interrupted work and verify handoffs.
 
-**[Download Coordinator](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip)** · [v1.6.2 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2) · [Checksums](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS)
+**[Download Coordinator](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip)** · [v1.6.2 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2) · [Checksums](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/SHA256SUMS)
 
 **664 skills · 15 workflows · 21 tool guides**. [Explore the full selection](LIBRARY.md).
 
@@ -12,8 +12,8 @@ Paste this into your Meta Muse Personal AI Assistant. If Muse asks for the ZIP, 
 
 ```text
 Help me set up or update the Muse Hub specialist in this package. Use the ZIP I attach, or download this release if you can access it:
-https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip
-Release checksums: https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS
+https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-coordinator-v1.6.2.zip
+Release checksums: https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/SHA256SUMS
 
 Extract the ZIP into a new staging folder. Check the ZIP against the release checksum if you can hash files. Check the package ID (coordinator) and version (v1.6.2) in MANIFEST.json. If you cannot download or extract the ZIP, ask me to attach it or share the extracted folder. If you detect a mismatch, stop and report it.
 

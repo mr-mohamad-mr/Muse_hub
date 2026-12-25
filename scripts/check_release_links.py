@@ -10,7 +10,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-REPOSITORY = 'https://github.com/Atlas-Agents-Hub/muse-hub'
+REPOSITORY = 'https://github.com/mr-mohamad-mr/Muse_hub'
 METADATA = frozenset({'SHA256SUMS', 'SPECIALIST_DOWNLOADS.json', 'SKILL_DOWNLOADS.json',
                       'WORKFLOW_DOWNLOADS.json', 'RELEASE_MANIFEST.json', 'DOWNLOADS.md'})
 VERSION = re.compile(r'v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\Z')

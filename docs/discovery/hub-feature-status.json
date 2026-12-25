@@ -1,10 +1,10 @@
 {
   "schema": "muse-hub/distribution-links/v1",
   "release": "v1.6.2",
-  "release_url": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2",
-  "website_url": "https://atlas-agents-hub.github.io/muse-hub/",
-  "downloads_url": "https://atlas-agents-hub.github.io/muse-hub/downloads.html",
-  "release_manifest_url": "https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/RELEASE_MANIFEST.json",
+  "release_url": "https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2",
+  "website_url": "https://mr-mohamad-mr.github.io/Muse_hub/",
+  "downloads_url": "https://mr-mohamad-mr.github.io/Muse_hub/downloads.html",
+  "release_manifest_url": "https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/RELEASE_MANIFEST.json",
   "specialist_catalog": "../../presets/catalog.json",
   "capability_catalog": "agent-capabilities.json",
   "setup_guides": "setup-journeys.json"

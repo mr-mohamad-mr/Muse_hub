@@ -24,7 +24,7 @@
     [name, new Set([...control.options].map(option => option.value))]));
   const controls = [search, kind, role, category, sort, reset, clearEmpty];
   const pageSize = Number(results.dataset.pageSize);
-  const repository = 'https://github.com/Atlas-Agents-Hub/muse-hub';
+  const repository = 'https://github.com/mr-mohamad-mr/Muse_hub';
   const expectedTotal = Number(results.dataset.total);
   const initialCount = document.querySelectorAll('.download-card').length;
   const groupKinds = {specialists:'specialist',skills:'skill',workflows:'workflow','tool-guides':'tool-guide'};

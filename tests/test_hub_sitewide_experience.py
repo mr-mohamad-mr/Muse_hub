@@ -240,7 +240,7 @@ class SitewideExperienceTests(unittest.TestCase):
         )
 
     def test_subject_structured_breadcrumbs_match_visible_pages(self):
-        site_base = "https://atlas-agents-hub.github.io/muse-hub/"
+        site_base = "https://mr-mohamad-mr.github.io/Muse_hub/"
         for page in self.subjects:
             with self.subTest(page=page.name):
                 source = page.read_text("utf-8")

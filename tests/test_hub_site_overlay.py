@@ -49,7 +49,7 @@ class MuseHubOverlay(unittest.TestCase):
         for slug, asset, body in cards:
             with self.subTest(role=slug):
                 self.assertEqual(asset, aliases.get(slug, slug))
-                expected = f"https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/{RELEASE}/muse-{asset}-{RELEASE}.zip"
+                expected = f"https://github.com/mr-mohamad-mr/Muse_hub/releases/download/{RELEASE}/muse-{asset}-{RELEASE}.zip"
                 self.assertIn('class="role-card-download" href="' + expected + '"', body)
         self.assertIn('aria-live="polite"', self.html)
 
@@ -68,8 +68,8 @@ class MuseHubOverlay(unittest.TestCase):
         fallback = set(re.findall(r'class="record-link" href="([^"]+)"', self.explore))
         self.assertEqual(fallback, published)
         for url in published - official:
-            self.assertTrue(url.startswith('https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/')
-                           or url == 'https://atlas-agents-hub.github.io/muse-hub/downloads.html?type=workflow', url)
+            self.assertTrue(url.startswith('https://github.com/mr-mohamad-mr/Muse_hub/blob/main/docs/')
+                           or url == 'https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?type=workflow', url)
         for text in ('Unofficial backends', 'nikships', 'Open project', 'Muse 300 tips'):
             self.assertNotIn(text, self.explore)
 

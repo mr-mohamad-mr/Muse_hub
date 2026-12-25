@@ -30,11 +30,11 @@ class PublicReleaseDownloads(unittest.TestCase):
         cls.directory=json.loads((ROOT/'hub/site/downloads.json').read_text(encoding='utf-8'))
 
 
-    def test_release_and_site_use_atlas_agents_hub(self):
+    def test_release_and_site_use_own_repository(self):
         from xml.etree import ElementTree
 
-        repository = 'https://github.com/Atlas-Agents-Hub/muse-hub'
-        pages = 'https://atlas-agents-hub.github.io/muse-hub/'
+        repository = 'https://github.com/mr-mohamad-mr/Muse_hub'
+        pages = 'https://mr-mohamad-mr.github.io/Muse_hub/'
         release_prefix = repository + '/releases/download/' + self.directory['version'] + '/'
         self.assertEqual(self.renderer.REPO, repository)
         self.assertEqual(self.checker.REPOSITORY, repository)
@@ -83,7 +83,7 @@ class PublicReleaseDownloads(unittest.TestCase):
         rows=self.directory['items']+self.directory['bundles']
         unique={row['asset']:row for row in rows}
         assets=[{'name':row['asset'],'state':'uploaded','size':123,'browser_download_url':row['url']} for row in unique.values()]
-        base='https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/'+self.directory['version']+'/'
+        base='https://github.com/mr-mohamad-mr/Muse_hub/releases/download/'+self.directory['version']+'/'
         names=('SHA256SUMS','SPECIALIST_DOWNLOADS.json','SKILL_DOWNLOADS.json',
                'WORKFLOW_DOWNLOADS.json','RELEASE_MANIFEST.json','DOWNLOADS.md',
                'muse-role-procedures-50-'+self.directory['version']+'.zip')
@@ -150,7 +150,7 @@ class PublicReleaseDownloads(unittest.TestCase):
             label = {'skill':'skills', 'workflow':'workflows', 'specialist':'specialist kits', 'tool-guide':'tool guides'}[key]
             self.assertIn(f'{value:,} {label}', index)
         for route in ('downloads.html', 'public/index.html', 'sitemap.xml'):
-            self.assertIn('https://atlas-agents-hub.github.io/muse-hub/' + route, index)
+            self.assertIn('https://mr-mohamad-mr.github.io/Muse_hub/' + route, index)
         self.assertIn('/releases/tag/' + self.directory['version'], index)
         self.assertEqual((ROOT/'hub/site/llms.txt').read_bytes(), output['llms.txt'])
 
@@ -371,7 +371,7 @@ class ReleaseContentProof(unittest.TestCase):
         rows=list(self.directory['items'])+list(self.directory['bundles'])
         name='muse-role-procedures-50-'+self.directory['version']+'.zip'
         rows.append({'id':'role-procedures-50','asset':name,
-                     'url':'https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/'+self.directory['version']+'/'+name})
+                     'url':'https://github.com/mr-mohamad-mr/Muse_hub/releases/download/'+self.directory['version']+'/'+name})
         for row in rows:
             raw=bodies[row['asset']]
             records[key.get(row.get('kind'),'bundles')].append({

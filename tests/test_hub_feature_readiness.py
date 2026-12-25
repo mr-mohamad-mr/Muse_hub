@@ -14,8 +14,8 @@ class FeatureDiscoveryContract(unittest.TestCase):
         release = json.loads((ROOT / "presets/catalog.json").read_bytes())["release"]
         self.assertEqual(current["schema"], "muse-hub/distribution-links/v1")
         self.assertEqual(current["release"], release)
-        self.assertEqual(current["release_url"], "https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/" + release)
-        self.assertEqual(current["downloads_url"], "https://atlas-agents-hub.github.io/muse-hub/downloads.html")
+        self.assertEqual(current["release_url"], "https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/" + release)
+        self.assertEqual(current["downloads_url"], "https://mr-mohamad-mr.github.io/Muse_hub/downloads.html")
         catalog = CURRENT.parent / current["setup_guides"]
         value = json.loads(catalog.read_bytes())
         self.assertEqual(value["schema"], "muse-hub/setup-guides/v1")
@@ -31,7 +31,7 @@ class FeatureDiscoveryContract(unittest.TestCase):
             with self.subTest(target=target):
                 self.assertIn("(" + target + ")", text)
                 self.assertTrue((README.parent / target).is_file())
-        self.assertIn("https://atlas-agents-hub.github.io/muse-hub/", text)
+        self.assertIn("https://mr-mohamad-mr.github.io/Muse_hub/", text)
 
 
 if __name__ == "__main__":

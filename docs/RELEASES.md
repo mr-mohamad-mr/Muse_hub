@@ -1,12 +1,12 @@
 # Muse Hub downloads and versions
 
-**Current release: [v1.6.2](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2)** · [Latest release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/latest) · [SHA256SUMS](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS)
+**Current release: [v1.6.2](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2)** · [Latest release](https://github.com/mr-mohamad-mr/Muse_hub/releases/latest) · [SHA256SUMS](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/SHA256SUMS)
 
 ## v1.6.2 — set up and update a Muse specialist
 
 Every specialist includes a complete portable skill inventory and a prompt you can paste into Muse to set up Main and three focused subchats or update an existing assistant. Open the prompt in your [specialist's setup guide](DOWNLOAD_A_SPECIALIST.md) or in `INSTALL_IN_MUSE.md` inside its ZIP.
 
-Browse [Muse Hub setup guides and official Meta resources](https://atlas-agents-hub.github.io/muse-hub/public/index.html), then use the [download library](https://atlas-agents-hub.github.io/muse-hub/downloads.html) to find a skill, workflow or tool guide.
+Browse [Muse Hub setup guides and official Meta resources](https://mr-mohamad-mr.github.io/Muse_hub/public/index.html), then use the [download library](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html) to find a skill, workflow or tool guide.
 
 Explore **5,200+ skills, nearly 400 workflows, 550+ task starters and 273 connectors**. Choose one of [15 specialist assistants](DOWNLOAD_A_SPECIALIST.md), each with Main instructions, three subchats, its expanded library, practical tools and selected service guides.
 
@@ -14,7 +14,7 @@ Find methods for building apps, debugging code, scientific research, SQL and dat
 
 ### Find the right method quickly
 
-Search the [skill and workflow library](https://atlas-agents-hub.github.io/muse-hub/downloads.html#skills) by keyword, refine by subject or specialist, and sort by name. Share filtered results, open a guide or download its subject pack. The [skill index](../collections/muse-starters-v1/SKILL_INDEX.md) provides readable subject pages on GitHub.
+Search the [skill and workflow library](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html#skills) by keyword, refine by subject or specialist, and sort by name. Share filtered results, open a guide or download its subject pack. The [skill index](../collections/muse-starters-v1/SKILL_INDEX.md) provides readable subject pages on GitHub.
 
 ### Connect the steps
 
@@ -30,12 +30,12 @@ Choose from [550+ task starters](../collections/muse-starters-v1/CATALOG.md), in
 
 ## Complete collections
 
-- [Complete toolkit](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-specialist-toolkit-v1.6.2.zip)
-- [All specialists](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-specialists-v1.6.2.zip)
-- [Skills and subject packs](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-skills-v1.6.2.zip)
-- [Workflows](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-workflows-v1.6.2.zip)
-- [Tool guides](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-tool-guides-v1.6.2.zip)
-- [Task starters](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-starters-v1.6.2.zip)
+- [Complete toolkit](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-specialist-toolkit-v1.6.2.zip)
+- [All specialists](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-specialists-v1.6.2.zip)
+- [Skills and subject packs](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-skills-v1.6.2.zip)
+- [Workflows](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-workflows-v1.6.2.zip)
+- [Tool guides](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-tool-guides-v1.6.2.zip)
+- [Task starters](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-starters-v1.6.2.zip)
 
 ## Open and check your download
 
@@ -67,55 +67,55 @@ Keep the original ZIP and your customized working copy separately. [Setup and sa
 
 ### v1.6.1 — searchable skills and a clearer homepage
 
-Browse the dark Muse Hub site, filter and sort the library, and preview Muse Planner on mobile and desktop. [v1.6.1 downloads](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.1) · [Changelog](../CHANGELOG.md#v161)
+Browse the dark Muse Hub site, filter and sort the library, and preview Muse Planner on mobile and desktop. [v1.6.1 downloads](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.1) · [Changelog](../CHANGELOG.md#v161)
 
 ### v1.6.0 — a larger library and working Spaces
 
-The [v1.6.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.0) expanded the skill and workflow library and introduced Muse Planner and Task Board.
+The [v1.6.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.0) expanded the skill and workflow library and introduced Muse Planner and Task Board.
 
 
 ### v1.5.0 — a larger practical library
 
-The [v1.5.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.5.0) expanded Muse Hub to 461 skills and 58 workflows, added 51 tool guides and introduced complete specialist libraries with searchable downloads. Its original packages and checksums remain available.
+The [v1.5.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.5.0) expanded Muse Hub to 461 skills and 58 workflows, added 51 tool guides and introduced complete specialist libraries with searchable downloads. Its original packages and checksums remain available.
 
 
 ### v1.4.0 — reusable plans and accessibility checks
 
-The [v1.4.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.4.0) added reminder, calendar and goal worksheets plus an HTML accessibility checker, with examples included in the relevant downloads.
+The [v1.4.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.4.0) added reminder, calendar and goal worksheets plus an HTML accessibility checker, with examples included in the relevant downloads.
 
 
 ### v1.3.0 - choose work that fits
 
-The [v1.3.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.3.0) added exact RICE scoring, prerequisite-aware planning, resource budgets and JSON/CSV examples to the existing Project Prioritization kit. Its original archives and checksums remain available.
+The [v1.3.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.3.0) added exact RICE scoring, prerequisite-aware planning, resource budgets and JSON/CSV examples to the existing Project Prioritization kit. Its original archives and checksums remain available.
 
 ### v1.2.0 - explore the whole Hub
 
-The [v1.2.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.2.0) opened six homepage paths, added guides for planning, engineering and creative work, and introduced shareable resource filters with browser Back and Forward. Its original archives and checksums remain available.
+The [v1.2.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.2.0) opened six homepage paths, added guides for planning, engineering and creative work, and introduced shareable resource filters with browser Back and Forward. Its original archives and checksums remain available.
 
 ### v1.1.2 - consistent release labels
 
-The [v1.1.2 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.1.2) generates homepage, specialist and Downloads version labels from the release catalog. Its archives and checksums remain available.
+The [v1.1.2 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.1.2) generates homepage, specialist and Downloads version labels from the release catalog. Its archives and checksums remain available.
 
 ### v1.1.1 - smoother setup and navigation
 
-The [v1.1.1 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.1.1) fixes skill-guide paths, includes kit practice files, improves keyboard and mobile navigation, and clarifies setup guides. Its original archives and checksums remain available.
+The [v1.1.1 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.1.1) fixes skill-guide paths, includes kit practice files, improves keyboard and mobile navigation, and clarifies setup guides. Its original archives and checksums remain available.
 
 ### v1.1.0 — individual specialists, skills and workflows
 
-The [v1.1.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.1.0) introduced individual downloads for all 15 specialists, 75 skills and 25 workflows, together with the published Muse Hub website. Its original archives and checksums remain available.
+The [v1.1.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.1.0) introduced individual downloads for all 15 specialists, 75 skills and 25 workflows, together with the published Muse Hub website. Its original archives and checksums remain available.
 
 ### v1.0.0 — toolkit, collection, and connectors
 
-The [v1.0.0 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.0.0) contains the earlier complete toolkit, specialist collection, and connector directory. Use its included instructions when working with those archives.
+The [v1.0.0 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.0.0) contains the earlier complete toolkit, specialist collection, and connector directory. Use its included instructions when working with those archives.
 
-- [Toolkit](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.0.0/muse-specialist-toolkit-v1.0.0.zip)
-- [Specialist collection](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.0.0/muse-specialist-collection-v1.0.0.zip)
-- [Connector directory](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.0.0/muse-custom-connectors-v1.0.0.zip)
-- [Checksums](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.0.0/SHA256SUMS.txt)
+- [Toolkit](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.0.0/muse-specialist-toolkit-v1.0.0.zip)
+- [Specialist collection](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.0.0/muse-specialist-collection-v1.0.0.zip)
+- [Connector directory](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.0.0/muse-custom-connectors-v1.0.0.zip)
+- [Checksums](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ### v0.4.1-alpha — eight runnable tools and eleven starter ZIPs
 
-The [v0.4.1-alpha release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v0.4.1-alpha) preserves eight standalone Python tools and eleven starter profiles with their original guides and checksums.
+The [v0.4.1-alpha release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v0.4.1-alpha) preserves eight standalone Python tools and eleven starter profiles with their original guides and checksums.
 
 For the archived Creative Studio executable, its extracted runner accepts:
 

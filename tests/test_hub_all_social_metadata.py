@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "hub/site"
-BASE = "https://atlas-agents-hub.github.io/muse-hub/"
+BASE = "https://mr-mohamad-mr.github.io/Muse_hub/"
 IMAGE = BASE + "social-card.png"
 
 

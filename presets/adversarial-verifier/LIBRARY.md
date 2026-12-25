@@ -4,17 +4,17 @@ Challenge authorized software, agent systems and releases with threat models, fa
 
 **426 skills · 6 workflows · 21 tool guides** · **3 task starters** · **10 recommended connectors**
 
-[Download the specialist](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-adversarial-verifier-v1.6.2.zip) · [Search its methods](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier) · [Setup](INSTALL.md)
+[Download the specialist](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-adversarial-verifier-v1.6.2.zip) · [Search its methods](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier) · [Setup](INSTALL.md)
 
 ## Browse by subject
 
 | Subject | Skills | Browse |
 | --- | ---: | --- |
-| Data & AI | 1 | [Explore](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&subject=Data%20%26%20AI) |
-| Research & science | 1 | [Explore](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&subject=Research%20%26%20science) |
-| Security | 416 | [Explore](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&subject=Security) |
-| Software & automation | 7 | [Explore](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&subject=Software%20%26%20automation) |
-| Using Muse | 1 | [Explore](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&subject=Using%20Muse) |
+| Data & AI | 1 | [Explore](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&subject=Data%20%26%20AI) |
+| Research & science | 1 | [Explore](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&subject=Research%20%26%20science) |
+| Security | 416 | [Explore](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&subject=Security) |
+| Software & automation | 7 | [Explore](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&subject=Software%20%26%20automation) |
+| Using Muse | 1 | [Explore](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&subject=Using%20Muse) |
 
 ## Start a useful task
 
@@ -22,7 +22,7 @@ Challenge authorized software, agent systems and releases with threat models, fa
 - [Release Acceptance Reviewer](../../collections/muse-starters-v1/starters/release-verifier/STARTER.md) — Check an exact candidate against its release criteria without publishing it.
 - [Defensive Code Review Partner](../../collections/muse-starters-v1/starters/defensive-code-reviewer/STARTER.md) — Review authorized source for concrete trust-boundary failures and remediation without offensive automation.
 
-[All task starters](../../collections/muse-starters-v1/CATALOG.md) · [All 6 workflows for this specialist](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role=adversarial-verifier&type=workflow)
+[All task starters](../../collections/muse-starters-v1/CATALOG.md) · [All 6 workflows for this specialist](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role=adversarial-verifier&type=workflow)
 
 ## Connect your services
 

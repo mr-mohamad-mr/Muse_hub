@@ -49,8 +49,8 @@ class MuseHubBrandLaunch(unittest.TestCase):
                      "docs/TERMINAL.md",
                      "docs/COMPANION_HOME.md",
                      "docs/handbook/specialists-by-task.md",
-                     "https://atlas-agents-hub.github.io/muse-hub/",
-                     f"https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/{RELEASE}"):
+                     "https://mr-mohamad-mr.github.io/Muse_hub/",
+                     f"https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/{RELEASE}"):
             self.assertIn(path,text)
         self.assertNotRegex(text, r"\b[HS]\d{2}\b")
         for stale in (f"{RELEASE} draft", "source-only", "not deployed"):

@@ -12,9 +12,9 @@ SITE_FILES = (
     "public/index.html", "public/styles.css", "public/app.js",
     "public/catalog.json", "INTEGRITY.json", "social-card.png"
 )
-SITE_URL = "https://atlas-agents-hub.github.io/muse-hub/"
+SITE_URL = "https://mr-mohamad-mr.github.io/Muse_hub/"
 RELEASE = json.loads((Path(__file__).resolve().parents[1]/"presets/catalog.json").read_bytes())["release"]
-RELEASE_URL = "https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/" + RELEASE
+RELEASE_URL = "https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/" + RELEASE
 
 class HubSitePublicAdmission(unittest.TestCase):
     def setUp(self):

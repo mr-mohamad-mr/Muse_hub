@@ -21,7 +21,7 @@ def outputs(root=ROOT):
     sources={row['id']:row for row in data['sources']}
     skills={row['id']:row for row in data['skills']}
     version=json.loads((root/'presets/catalog.json').read_bytes())['release']
-    release='https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/'+version+'/'
+    release='https://github.com/mr-mohamad-mr/Muse_hub/releases/download/'+version+'/'
     import build_release
     skill_routes=build_release.skill_download_layout(data,version)
     result={}
@@ -51,7 +51,7 @@ def outputs(root=ROOT):
                 body=body.replace('tools/workflow_graph.py workflows/'+row['id']+'/',
                                   '../../../tools/workflow_library.py ../workflow-assets/'+row['id']+'/')
         add(folder+row['id']+'.md',body)
-    index=f"# Muse skills\n\nChoose from **{len(skills)} skills**. Each download includes its method and supporting files. [Search by subject or specialist](https://atlas-agents-hub.github.io/muse-hub/downloads.html#skills).\n\n"
+    index=f"# Muse skills\n\nChoose from **{len(skills)} skills**. Each download includes its method and supporting files. [Search by subject or specialist](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html#skills).\n\n"
     large=len(skills)>600
     if large:
         index+='## Browse the library\n\nDownload a subject pack, open `SKILLS.md`, and choose the method for your task. Each search result names the exact `skills/<skill-id>/SKILL.md` entry inside its pack.\n\n| Subject | Skills | Read the guides |\n| --- | ---: | --- |\n'
@@ -65,7 +65,7 @@ def outputs(root=ROOT):
             index+='## '+category+'\n\n| Skill | Use it when | Download |\n| --- | --- | --- |\n'
             chunks=[rows]
         for number,chunk in enumerate(chunks,1):
-            page=f'# {category}: Muse skills\n\n{len(rows)} skills · Page {number} of {len(chunks)}\n\n[All subjects](../../muse-starters-v1/SKILL_INDEX.md) · [Search and download](https://atlas-agents-hub.github.io/muse-hub/downloads.html#skills)\n\n'
+            page=f'# {category}: Muse skills\n\n{len(rows)} skills · Page {number} of {len(chunks)}\n\n[All subjects](../../muse-starters-v1/SKILL_INDEX.md) · [Search and download](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html#skills)\n\n'
             if large:
                 page+=' · '.join(f'[Page {i}]({slug}-{i:03d}.md)' for i in range(1,len(chunks)+1))+'\n\n'
             page+='| Skill | Use it when | Download |\n| --- | --- | --- |\n'
@@ -105,10 +105,10 @@ def outputs(root=ROOT):
         for key in workflows:chosen.update(by_workflow[key]['skills'])
         count=len(set(tool_guides.selected_ids(guides,role=rid))|
                   {gid for key in workflows for gid in by_workflow[key].get('tool_guides',[])})
-        roles+=f"| [{row['title']}](../../presets/{canonical}/README.md) | {len(chosen)} | {len(workflows)} | {count} | [Browse](https://atlas-agents-hub.github.io/muse-hub/downloads.html?role={rid}) |\n"
+        roles+=f"| [{row['title']}](../../presets/{canonical}/README.md) | {len(chosen)} | {len(workflows)} | {count} | [Browse](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?role={rid}) |\n"
     roles+='\n[Tool guides](../tools/README.md) · [Combined tool workflows](../tools/workflows.md) · [All skills](../../collections/muse-starters-v1/SKILL_INDEX.md) · [All workflows](../../collections/library/WORKFLOWS.md)\n'
     add('docs/collection/SPECIALIST_LIBRARY.md',roles)
-    add('collections/library/README.md',f"# Muse skill library\n\nExplore **{len(skills)} skills**, **{len(data['workflows'])} workflows** and **{len(guides['guides'])} tool guides** for engineering, research, data, design, creative work and everyday projects.\n\n- [Browse every skill](../muse-starters-v1/SKILL_INDEX.md).\n- [Choose a workflow](WORKFLOWS.md).\n- [Find skills and tools for your specialist](../../docs/collection/SPECIALIST_LIBRARY.md).\n- [Search and download ZIPs](https://atlas-agents-hub.github.io/muse-hub/downloads.html).\n\nExtract a ZIP and open `START_HERE.md`. Give Muse the selected method and your task. Each skill includes the reference files, examples and tools used by its instructions; the method states any additional software or account setup needed for its commands.\n")
+    add('collections/library/README.md',f"# Muse skill library\n\nExplore **{len(skills)} skills**, **{len(data['workflows'])} workflows** and **{len(guides['guides'])} tool guides** for engineering, research, data, design, creative work and everyday projects.\n\n- [Browse every skill](../muse-starters-v1/SKILL_INDEX.md).\n- [Choose a workflow](WORKFLOWS.md).\n- [Find skills and tools for your specialist](../../docs/collection/SPECIALIST_LIBRARY.md).\n- [Search and download ZIPs](https://mr-mohamad-mr.github.io/Muse_hub/downloads.html).\n\nExtract a ZIP and open `START_HERE.md`. Give Muse the selected method and your task. Each skill includes the reference files, examples and tools used by its instructions; the method states any additional software or account setup needed for its commands.\n")
     return result
 
 

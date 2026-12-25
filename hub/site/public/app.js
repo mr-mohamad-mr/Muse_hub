@@ -30,8 +30,8 @@
       if (url.href !== value || url.username || url.password || url.port) return false;
       return officialMetaUrls.has(value) ||
         (url.origin === 'https://github.com' &&
-          url.pathname.startsWith('/Atlas-Agents-Hub/muse-hub/blob/main/docs/')) ||
-        (url.origin === 'https://atlas-agents-hub.github.io' &&
+          url.pathname.startsWith('/mr-mohamad-mr/Muse_hub/blob/main/docs/')) ||
+        (url.origin === 'https://mr-mohamad-mr.github.io' &&
           url.pathname === '/muse-hub/downloads.html');
     } catch { return false; }
   };

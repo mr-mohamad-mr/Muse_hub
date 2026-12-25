@@ -2,7 +2,7 @@
 
 Understand software and protocol behavior with authorized observations, defensive trace analysis, scoped experiments and clean-room reconstructions.
 
-**[Download Reverse Engineering & Security Researcher](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip)** · [v1.6.2 release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/tag/v1.6.2) · [Checksums](https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS)
+**[Download Reverse Engineering & Security Researcher](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip)** · [v1.6.2 release](https://github.com/mr-mohamad-mr/Muse_hub/releases/tag/v1.6.2) · [Checksums](https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/SHA256SUMS)
 
 **441 skills · 5 workflows · 11 tool guides**. [Explore the full selection](LIBRARY.md).
 
@@ -12,8 +12,8 @@ Paste this into your Meta Muse Personal AI Assistant. If Muse asks for the ZIP, 
 
 ```text
 Help me set up or update the Muse Hub specialist in this package. Use the ZIP I attach, or download this release if you can access it:
-https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip
-Release checksums: https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/v1.6.2/SHA256SUMS
+https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/muse-reverse-engineering-researcher-v1.6.2.zip
+Release checksums: https://github.com/mr-mohamad-mr/Muse_hub/releases/download/v1.6.2/SHA256SUMS
 
 Extract the ZIP into a new staging folder. Check the ZIP against the release checksum if you can hash files. Check the package ID (reverse-engineering-researcher) and version (v1.6.2) in MANIFEST.json. If you cannot download or extract the ZIP, ask me to attach it or share the extracted folder. If you detect a mismatch, stop and report it.
 

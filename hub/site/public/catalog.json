@@ -13,7 +13,7 @@
         "doors"
       ],
       "summary": "Set up a specialist, start with a Space, or choose a workflow.",
-      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/GETTING_STARTED.md"
+      "url": "https://github.com/mr-mohamad-mr/Muse_hub/blob/main/docs/GETTING_STARTED.md"
     },
     {
       "category": "Muse Hub",
@@ -26,7 +26,7 @@
         "cli"
       ],
       "summary": "Use the local toolkit and keep project files together.",
-      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/TERMINAL.md"
+      "url": "https://github.com/mr-mohamad-mr/Muse_hub/blob/main/docs/TERMINAL.md"
     },
     {
       "category": "Muse Hub",
@@ -39,7 +39,7 @@
         "companion"
       ],
       "summary": "Set up a Space for projects, next actions, and weekly reviews.",
-      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/spaces/MUSE_PLANNER.md"
+      "url": "https://github.com/mr-mohamad-mr/Muse_hub/blob/main/docs/spaces/MUSE_PLANNER.md"
     },
     {
       "category": "Muse Hub",
@@ -52,7 +52,7 @@
         "family"
       ],
       "summary": "Hand off a task with the context, recipient, and result clearly defined.",
-      "url": "https://github.com/Atlas-Agents-Hub/muse-hub/blob/main/docs/FAMILY_LINK.md"
+      "url": "https://github.com/mr-mohamad-mr/Muse_hub/blob/main/docs/FAMILY_LINK.md"
     },
     {
       "category": "Muse Hub",
@@ -65,7 +65,7 @@
         "doors"
       ],
       "summary": "Search workflows for software repair, reviews, and release checks.",
-      "url": "https://atlas-agents-hub.github.io/muse-hub/downloads.html?type=workflow"
+      "url": "https://mr-mohamad-mr.github.io/Muse_hub/downloads.html?type=workflow"
     },
     {
       "category": "Official Meta",

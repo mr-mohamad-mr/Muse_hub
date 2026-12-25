@@ -7,12 +7,12 @@ Run the specialist tools, create an editable assistant kit, or export instructio
 Use Python 3.12+ and Git. These commands work in Windows PowerShell, macOS Terminal, and Linux; use `python3` when appropriate.
 
 ```sh
-git clone https://github.com/Atlas-Agents-Hub/muse-hub.git
+git clone https://github.com/mr-mohamad-mr/Muse_hub.git
 cd muse-hub
 python -B quickstart.py --all
 ```
 
-The check creates and inspects temporary packages for all 15 roles. The [current release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/latest) also offers downloads with included start guides.
+The check creates and inspects temporary packages for all 15 roles. The [current release](https://github.com/mr-mohamad-mr/Muse_hub/releases/latest) also offers downloads with included start guides.
 
 ## Create an assistant kit
 

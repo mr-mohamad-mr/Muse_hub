@@ -18,9 +18,9 @@ from muse_collection import load_collection
 from tool_guides import load_guides
 from build_release import ALIASES, ROLE_WORKFLOWS, skill_download_layout, planner_asset
 
-REPO = 'https://github.com/Atlas-Agents-Hub/muse-hub'
+REPO = 'https://github.com/mr-mohamad-mr/Muse_hub'
 # Versioned guide links must match the actual selected downloadable release.
-SITE_BASE = 'https://atlas-agents-hub.github.io/muse-hub/'
+SITE_BASE = 'https://mr-mohamad-mr.github.io/Muse_hub/'
 SOCIAL_IMAGE = SITE_BASE + 'social-card.png'
 
 
@@ -381,7 +381,7 @@ def subject_pages(data: dict, home: str) -> dict[str,bytes]:
                      f'resources on this page. <a href="#subject-more">Jump to more ranges</a></p>' if slices else '')
             more=(f'<section class="subject-more" aria-label="More resources on this page">'
                   f'<h2 id="subject-more" tabindex="-1">More resources on this page</h2>{"".join(slices)}</section>' if slices else '')
-            url='https://atlas-agents-hub.github.io/muse-hub/'+route
+            url='https://mr-mohamad-mr.github.io/Muse_hub/'+route
             page_description=(intros[label] if len(pages)==1 else
                 f'{intros[label]} Browse {label.lower()} resources on page {number} of {len(pages)}.')
             schema={'@context':'https://schema.org','@type':'CollectionPage','name':title,
@@ -668,9 +668,9 @@ def render(data: dict, root: Path = ROOT, *, home: str | None = None) -> str:
   <meta name="theme-color" content="#151515">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Search {display_count('skill', counts['skill'])} Muse AI skills, {display_count('workflow', counts['workflow'])} workflows, specialist kits and tool guides. Filter by subject or specialist and sort by title.">
-  <link rel="canonical" href="https://atlas-agents-hub.github.io/muse-hub/downloads.html">
+  <link rel="canonical" href="https://mr-mohamad-mr.github.io/Muse_hub/downloads.html">
 {social_meta(SITE_BASE + 'downloads.html', 'Muse AI Skills, Workflows and Specialist Downloads', 'Find the skills, workflows and tools for your next task.')}
-  <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@type':'CollectionPage','name':'Muse Hub Downloads','url':'https://atlas-agents-hub.github.io/muse-hub/downloads.html','image':SOCIAL_IMAGE,'description':'Muse AI skills, workflows, specialists and tool guides.','isPartOf':{'@type':'WebSite','name':'Muse Hub','url':'https://atlas-agents-hub.github.io/muse-hub/'}})}</script>
+  <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@type':'CollectionPage','name':'Muse Hub Downloads','url':'https://mr-mohamad-mr.github.io/Muse_hub/downloads.html','image':SOCIAL_IMAGE,'description':'Muse AI skills, workflows, specialists and tool guides.','isPartOf':{'@type':'WebSite','name':'Muse Hub','url':'https://mr-mohamad-mr.github.io/Muse_hub/'}})}</script>
   <title>Muse AI Skills &amp; Workflow Downloads | Muse Hub</title>
 {favicon}
   <link rel="stylesheet" href="site.css">\n  <link rel="stylesheet" href="experience.css">\n  <script defer src="downloads.js"></script>
@@ -730,12 +730,12 @@ def outputs(root: Path = ROOT) -> dict[str,bytes]:
             'downloads.html':render(data,root,home=home).encode('utf-8')}
     result.update(subject_pages(data,home))
     # Publish a project-specific answer-engine index from the same inventory as the website.
-    base='https://atlas-agents-hub.github.io/muse-hub/'
+    base='https://mr-mohamad-mr.github.io/Muse_hub/'
     counts=data['counts']
     result['llms.txt']=(
         '# Muse Hub\n\n'
         "> Muse Hub is an open-source toolkit for Meta's Muse AI. "
-        'Published by Atlas Agents Hub. '
+        'Maintained by Mamad Mirza. '
         f"The library includes {counts['skill']:,} skills, {counts['workflow']:,} workflows, "
         f"{counts['specialist']} specialist kits and {counts['tool-guide']} tool guides.\n\n"
         '## Start here\n\n'
@@ -750,7 +750,7 @@ def outputs(root: Path = ROOT) -> dict[str,bytes]:
     ).encode('utf-8')
     urls=['','downloads.html','public/index.html',*sorted(name for name in result if name.startswith('library/'))]
     result['sitemap.xml']=('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
-        ''.join('<url><loc>https://atlas-agents-hub.github.io/muse-hub/'+name+'</loc></url>\n' for name in urls)+'</urlset>\n').encode('utf-8')
+        ''.join('<url><loc>https://mr-mohamad-mr.github.io/Muse_hub/'+name+'</loc></url>\n' for name in urls)+'</urlset>\n').encode('utf-8')
     return result
 
 

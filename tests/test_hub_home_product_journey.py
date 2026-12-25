@@ -55,7 +55,7 @@ class HomeJourneys(unittest.TestCase):
     def test_routes_and_downloads_have_real_targets(self):
         self.assertEqual(self.html.count('class="role-card"'),15)
         self.assertEqual(set(re.findall(r'data-release-caption="([^"]+)"',self.html)),{"packages","specialist","footer"})
-        self.assertEqual(len(re.findall('href="https://github.com/Atlas-Agents-Hub/muse-hub/releases/download/[^"]+"',self.html)),18)
+        self.assertEqual(len(re.findall('href="https://github.com/mr-mohamad-mr/Muse_hub/releases/download/[^"]+"',self.html)),18)
         for anchor in ("main","companion-spaces","specialists","setup","toolkit","explore","roadmap"):
             self.assertIn(anchor,self.page.anchor)
         for href,cls in self.page.links:

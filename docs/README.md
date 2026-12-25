@@ -41,10 +41,10 @@ Open the [Space template catalogue](spaces/README.md) for runnable projects, sou
 
 ## Explore Muse and community tools
 
-[Muse features](https://muse.ai/) · [Reminders and scheduled tasks](https://www.meta.com/help/superintelligence/1484325780075655/) · [Muse Gadgets](https://gadgets.muse.ai/) · [Muse Hub guides and official Meta resources](https://atlas-agents-hub.github.io/muse-hub/public/index.html)
+[Muse features](https://muse.ai/) · [Reminders and scheduled tasks](https://www.meta.com/help/superintelligence/1484325780075655/) · [Muse Gadgets](https://gadgets.muse.ai/) · [Muse Hub guides and official Meta resources](https://mr-mohamad-mr.github.io/Muse_hub/public/index.html)
 
 ## Build and extend
 
 [Developer quickstart](GITHUB_QUICKSTART.md) · [Tool adapters](TOOL_ADAPTERS.md) · [Runnable workflows](WORKFLOWS.md) · [Included capabilities](CAPABILITIES.md) · [Host setup](HOST_COMPATIBILITY.md) · [Architecture](ARCHITECTURE.md) · [Development](DEVELOPMENT.md) · [Security](SECURITY.md)
 
-[Muse Hub](https://atlas-agents-hub.github.io/muse-hub/) · [Repository](https://github.com/Atlas-Agents-Hub/muse-hub) · [Current release](https://github.com/Atlas-Agents-Hub/muse-hub/releases/latest)
+[Muse Hub](https://mr-mohamad-mr.github.io/Muse_hub/) · [Repository](https://github.com/mr-mohamad-mr/Muse_hub) · [Current release](https://github.com/mr-mohamad-mr/Muse_hub/releases/latest)

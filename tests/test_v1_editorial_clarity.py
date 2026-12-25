@@ -34,7 +34,7 @@ class EditorialClarity(unittest.TestCase):
                          "550+ task starters",f"{len(connectors)} connectors","START_HERE.md",
                          "tools/muse_collection.py demo data-engineer",
                          "docs/connectors/README.md","docs/GETTING_STARTED.md", "docs/TERMINAL.md",
-                         f"releases/tag/{release}", "https://atlas-agents-hub.github.io/muse-hub/downloads.html"):
+                         f"releases/tag/{release}", "https://mr-mohamad-mr.github.io/Muse_hub/downloads.html"):
             with self.subTest(expected=expected):
                 self.assertIn(expected.lower(),body.lower())
         self.assertLess(len(body.encode("utf-8")),8000)

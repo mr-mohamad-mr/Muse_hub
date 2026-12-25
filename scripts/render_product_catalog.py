@@ -20,8 +20,8 @@ from muse_presets.planner_package import ROLES as PLANNER_ROLES
 from render_downloads import subject
 from render_specialist_directory import AREAS, COPY
 
-REPO='https://github.com/Atlas-Agents-Hub/muse-hub'
-SITE='https://atlas-agents-hub.github.io/muse-hub/'
+REPO='https://github.com/mr-mohamad-mr/Muse_hub'
+SITE='https://mr-mohamad-mr.github.io/Muse_hub/'
 # These pages describe the current collection. Historical release notes and the
 # original compatibility fixtures retain their original counts and versions.
 CURRENT_PAGES=(
